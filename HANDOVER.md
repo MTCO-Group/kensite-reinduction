@@ -88,7 +88,8 @@ Questions are in `app/content/quizzes/<section>.json`. Each one looks like this:
 - `"type": "askCora"` marks it "You need Cora for this one" with an Open Cora button.
 - `afterSlide` is the `id` of the slide it is asked after.
 - `slide` is the title shown in the "go back over these" list when someone does not pass. It is not shown anywhere else.
-- `passMark` at the top of the file is the number needed to pass (10 of 12).
+- `passMark` at the top of the file is the number needed to pass: 10 of 12, and 11 of 13 in The Kensite Way. The result screen and the record work the numbers out from the file.
+- `n` is the question's number, in the order it is asked. If you add a question in the middle, renumber the ones after it.
 
 ### Change a quiz version number
 
@@ -99,7 +100,7 @@ At the top of each quiz file, `"version": 1`. Increase it (to 2, and so on) when
 | File | What it holds |
 | --- | --- |
 | `settings.json` | Every piece of app wording (buttons, headings, the record's labels, the email subject and body), the HR email address, the **Cora Teams link** (`coraTeamsLink`, still the general Teams address until Cora's own link is added), the maximum typed answer length, and the section list. Setting `"available": false` on a section closes it ("Not open yet"). Each section's `minutes` is the time estimate shown on the first screen, on Home and against each section; the total is added up from them. The estimates include the four Kensite Way clips (about 40 minutes together). |
-| `reflect.json` | The Kensite Way questions about yourself, the four-point scale and the commitment. Each says which slide it comes before or after. |
+| `reflect.json` | The Kensite Way questions about yourself: for each value a question before it, a clip question, three check questions and a look-back question (when did you last fall short, and what would you do differently). Also the four-point scale, and the commitment: the value to work on, one thing to do differently, and a tick to commit to all five values. Each says which slide it comes before or after. |
 | `cora.json` | The five Cora tasks in sections 2 to 6, and the "if Cora is not working" line. |
 | `acknowledgements.json` | Read-and-acknowledge steps. Holds PO22 The Kensite Way, after the "The minimum, every day" slide in The Kensite Way. Put direct links in `breatheLink` and `imsLink` to show Open in Breathe and Open in the IMS buttons; while they are empty, only the written directions and the Ask Cora box show. |
 

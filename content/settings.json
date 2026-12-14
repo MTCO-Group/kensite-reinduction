@@ -11,7 +11,7 @@
     {
       "id": "2-kensite-way",
       "available": true,
-      "minutes": 90
+      "minutes": 100
     },
     {
       "id": "3-appraised",
@@ -75,11 +75,11 @@
     "resultHeading": "Your result",
     "resultScore": "{score} of {total}",
     "attemptN": "Attempt {n}",
-    "resultPassed": "Passed. The pass mark is 80%, which is 10 of 12.",
-    "resultNotPassed": "Not passed this time. The pass mark is 80%, which is 10 of 12.",
+    "resultPassed": "Passed. The pass mark is 80%, which is {passMark} of {total}.",
+    "resultNotPassed": "Not passed this time. The pass mark is 80%, which is {passMark} of {total}.",
     "goBackOver": "Go back over these before you retake the section:",
     "retake": "Retake this section",
-    "retakeNote": "A retake goes through the section again, and you answer all 12 questions again. Every attempt is counted on your record.",
+    "retakeNote": "A retake goes through the section again, and you answer all {total} questions again. Every attempt is counted on your record.",
     "continueTo": "Continue to section {n}",
     "backHome": "Back to home",
     "helpHeading": "Help",
@@ -126,7 +126,7 @@
     "recordJob": "Job title",
     "recordManager": "Line Manager",
     "recordPassMark": "Pass mark",
-    "recordPassMarkValue": "80%, 10 of 12",
+    "recordPassMarkValue": "80% in each section",
     "recordColSection": "Section",
     "recordColScore": "Score",
     "recordColPercent": "%",
@@ -159,7 +159,8 @@
     "timeHoursMinutes": "{h} hours {m} minutes",
     "totalTime": "This takes about {time} in total, including the videos. You do not have to do it all in one go.",
     "sectionTime": "About {minutes} minutes",
-    "sectionTimeNote": "This section takes about {minutes} minutes, including the questions."
+    "sectionTimeNote": "This section takes about {minutes} minutes, including the questions.",
+    "pledgeAgreed": "Agreed, {date}"
   },
   "maxTyped": 200
 }

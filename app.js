@@ -125,7 +125,7 @@
     else {
       var has = slideIds(kw);
       C.reflect.values.forEach(function (v) {
-        [v.before && v.before.showBefore, v.afterClip && v.afterClip.showAfter, v.check && v.check.showAfter].forEach(function (id) {
+        [v.before && v.before.showBefore, v.afterClip && v.afterClip.showAfter, v.check && v.check.showAfter, v.lookBack && v.lookBack.showAfter].forEach(function (id) {
           if (id && !has[id]) p.push('content/reflect.json, ' + v.value + ': names a slide that is not there: "' + id + '".');
         });
       });
@@ -166,7 +166,7 @@
   /* ------------------------------------------------------------------ saved state */
 
   /* reflect, tryCora and cora sit outside the attempts, so they are kept on a retake. */
-  function blankState() { return { v: 1, details: null, sections: {}, reflect: { before: {}, afterClip: {}, check: {}, commitment: {} }, tryCora: {}, cora: {}, ack: {} }; }
+  function blankState() { return { v: 1, details: null, sections: {}, reflect: { before: {}, afterClip: {}, check: {}, lookBack: {}, commitment: {} }, tryCora: {}, cora: {}, ack: {} }; }
   function fillState() {
     var b = blankState();
     Object.keys(b).forEach(function (k) { if (S[k] == null) S[k] = b[k]; });
@@ -250,6 +250,9 @@
       values.forEach(function (v, i) {
         if (v.check && v.check.showAfter === sl.id) { notice(); steps.push({ type: 'check', value: i }); }
       });
+      values.forEach(function (v, i) {
+        if (v.lookBack && v.lookBack.showAfter === sl.id) { notice(); steps.push({ type: 'lookBack', value: i }); }
+      });
       tasks.filter(function (x) { return x.showAfter === sl.id; }).forEach(function (task) {
         if (task.id === firstTask) steps.push({ type: 'coraNotice' });
         steps.push({ type: 'cora', task: task });
@@ -282,7 +285,10 @@
       case 'check':
         var c = R.check[step.value] || [];
         return C.reflect.values[step.value].check.questions.every(function (x, i) { return !!c[i]; });
-      case 'commitment': return !!R.commitment.value && filled(R.commitment.text);
+      case 'lookBack':
+        var lb = R.lookBack[step.value] || {};
+        return filled(lb.when) && filled(lb.change);
+      case 'commitment': return !!R.commitment.value && filled(R.commitment.text) && (!C.reflect.commitment.pledge || !!R.commitment.pledge);
       case 'ack': return !!(S.ack[step.item.id] || {}).ticked;
       case 'tryCora': return !!(S.tryCora.done || S.tryCora.down);
       case 'cora':
@@ -612,16 +618,35 @@
         });
       }
     },
+    lookBack: {
+      body: function (sid, step) {
+        var lb = C.reflect.values[step.value].lookBack, got = S.reflect.lookBack[step.value] || {};
+        return badge('aboutYou') + '<p class="qlabel">' + esc(valueName(step.value)) + '</p>' +
+          (C.reflect.lookBackHelp ? '<p class="qhint">' + esc(C.reflect.lookBackHelp) + '</p>' : '') +
+          textBox('ans1', got.when, '<label class="qtext" for="ans1">' + esc(lb.question) + '</label>') +
+          textBox('ans2', got.change, '<label class="qtext second" for="ans2">' + esc(lb.then) + '</label>');
+      },
+      bind: function (sid, step, done) {
+        var rec = S.reflect.lookBack[step.value] || (S.reflect.lookBack[step.value] = {});
+        bindText('ans1', function (v) { rec.when = v; done(); });
+        bindText('ans2', function (v) { rec.change = v; done(); });
+      }
+    },
     commitment: {
       body: function () {
         var c = C.reflect.commitment, got = S.reflect.commitment;
         return badge('aboutYou') + '<h2 class="qtext" id="qtext">' + esc(c.pick) + '</h2><p class="qhint">' + T('pickOne') + '</p>' +
           choiceList('value', C.reflect.values.map(function (v) { return v.value; }), got.value, 'qtext') +
-          textBox('ans', got.text, '<label class="qtext second" for="ans">' + esc(c.text) + '</label>');
+          textBox('ans', got.text, '<label class="qtext second" for="ans">' + esc(c.text) + '</label>') +
+          (c.pledge ? '<div class="pledge">' + tickBox('tick', c.pledge, got.pledge) + '</div>' : '');
       },
       bind: function (sid, step, done) {
         bindChoices(app.querySelector('main'), function (n, v) { S.reflect.commitment.value = v; done(); });
         bindText('ans', function (v) { S.reflect.commitment.text = v; done(); });
+        var tk = document.getElementById('tick');
+        if (tk) tk.addEventListener('change', function (e) {
+          S.reflect.commitment.pledge = e.target.checked; S.reflect.commitment.pledgeAt = nowIso(); done();
+        });
       }
     },
     tryCora: {
@@ -848,7 +873,7 @@
       '<p class="qlabel">' + esc(sectionWhere(sid)) + '</p>' +
       '<h1 class="screen">' + T('resultHeading') + '</h1>' +
       '<p class="result-score">' + T('resultScore', { score: att.score, total: att.total }) + '<small>' + pct(att.score, att.total) + '%</small></p>' +
-      '<p class="result-status">' + T(att.passed ? 'resultPassed' : 'resultNotPassed') + '</p>' +
+      '<p class="result-status">' + T(att.passed ? 'resultPassed' : 'resultNotPassed', { passMark: quiz.passMark, total: att.total }) + '</p>' +
       '<p class="attempt">' + T('attemptN', { n: att.n }) + '</p>';
     var actions = '';
     if (att.passed) {
@@ -862,7 +887,7 @@
       });
       body += '<h2 class="sub">' + T('goBackOver') + '</h2><ul class="goback">' +
         titles.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul>' +
-        '<p class="note">' + T('retakeNote') + '</p>';
+        '<p class="note">' + T('retakeNote', { total: att.total }) + '</p>';
       actions += '<button class="btn" data-act="retake">' + T('retake') + '</button>' +
         '<a class="btn secondary" href="#/home">' + T('backHome') + '</a>';
     }
@@ -1023,11 +1048,13 @@
         if (v.before) qa(v.before.question, R.before[i]);
         if (v.afterClip) qa(v.afterClip.question, R.afterClip[i]);
         if (v.check) v.check.questions.forEach(function (q, j) { qa(q, (R.check[i] || [])[j]); });
+        if (v.lookBack) { var lbr = R.lookBack[i] || {}; qa(v.lookBack.question, lbr.when); qa(v.lookBack.then, lbr.change); }
         y += 1;
       });
       heading(Rt('recordCommitment'), 12);
       qa(C.reflect.commitment.pick, R.commitment.value);
       qa(C.reflect.commitment.text, R.commitment.text);
+      if (C.reflect.commitment.pledge) qa(C.reflect.commitment.pledge, R.commitment.pledge ? Rt('pledgeAgreed', { date: fmtDate(R.commitment.pledgeAt) }) : '');
       y += 4; rule();
       heading(C.cora.title, 14);
       C.cora.tasks.forEach(function (task) {

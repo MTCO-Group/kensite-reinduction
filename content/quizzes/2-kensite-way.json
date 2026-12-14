@@ -1,8 +1,8 @@
 {
  "section": 2,
  "title": "The Kensite Way",
- "version": 1,
- "passMark": 10,
+ "version": 2,
+ "passMark": 11,
  "questions": [
   {
    "question": "You are helping load a delivery and notice the order shows a furniture pack that is not on the vehicle. You did not pick the order. What do you do?",
@@ -31,6 +31,19 @@
    "afterSlide": "atl"
   },
   {
+   "question": "A customer rings and explains what they need on site. What is the easy-to-deal-with response?",
+   "options": {
+    "A": "Ask them to put it all in an email, so nothing gets missed",
+    "B": "Type it up while they are on the call, read it back to them, and email it to yourself",
+    "C": "Ask them to call back when the hire desk is less busy",
+    "D": "Pass them to whoever is free"
+   },
+   "answer": "B",
+   "slide": "Their job, or ours?",
+   "n": 3,
+   "afterSlide": "easyjob"
+  },
+  {
    "question": "A customer asks for a Saturday delivery, which we do not normally offer. What is the Can Do answer?",
    "options": {
     "A": "“We don’t do Saturdays.”",
@@ -40,7 +53,7 @@
    },
    "answer": "D",
    "slide": "Can Do",
-   "n": 3,
+   "n": 4,
    "afterSlide": "cando"
   },
   {
@@ -53,7 +66,7 @@
    },
    "answer": "C",
    "slide": "Good to Deal With",
-   "n": 4,
+   "n": 5,
    "afterSlide": "gtdw"
   },
   {
@@ -66,7 +79,7 @@
    },
    "answer": "D",
    "slide": "Good to Deal With",
-   "n": 5,
+   "n": 6,
    "afterSlide": "gtdw"
   },
   {
@@ -79,7 +92,7 @@
    },
    "answer": "D",
    "slide": "Good to deal with means being clear",
-   "n": 6,
+   "n": 7,
    "afterSlide": "clear"
   },
   {
@@ -92,7 +105,7 @@
    },
    "answer": "A",
    "slide": "Finished Properly, at Pace",
-   "n": 7,
+   "n": 8,
    "afterSlide": "fpap"
   },
   {
@@ -105,7 +118,7 @@
    },
    "answer": "B",
    "slide": "Finished Properly, at Pace",
-   "n": 8,
+   "n": 9,
    "afterSlide": "fpap"
   },
   {
@@ -118,7 +131,7 @@
    },
    "answer": "C",
    "slide": "1% Better Every Day",
-   "n": 9,
+   "n": 10,
    "afterSlide": "onepct"
   },
   {
@@ -131,7 +144,7 @@
    },
    "answer": "B",
    "slide": "1% Better Every Day",
-   "n": 10,
+   "n": 11,
    "afterSlide": "onepct"
   },
   {
@@ -144,7 +157,7 @@
    },
    "answer": "D",
    "slide": "Straight and Fair",
-   "n": 11,
+   "n": 12,
    "afterSlide": "straight"
   },
   {
@@ -157,7 +170,7 @@
    },
    "answer": "B",
    "slide": "The minimum, every day",
-   "n": 12,
+   "n": 13,
    "afterSlide": "standards"
   }
  ],

@@ -311,3 +311,4 @@ h3.saylabel { font-size: 17px; }
 .time-total { font-weight: 700; margin: 0 0 16px; }
 .sec .meta.time::before { content: "\23F1"; margin-right: 6px; }
 .time-note { display: inline-block; font-size: 15px; font-weight: 700; padding: 6px 12px; border-radius: 6px; background: rgba(255,255,255,.9); color: var(--grey); margin: 0 0 8px !important; }
+.pledge .tick { border-color: var(--green); margin-top: 28px; font-size: 18px; }

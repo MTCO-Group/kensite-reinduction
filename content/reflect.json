@@ -34,6 +34,11 @@
      "Do you raise a problem early, or after the event?",
      "Do you bring results, or reasons?"
     ]
+   },
+   "lookBack": {
+    "showAfter": "atl",
+    "question": "When were you last below the line? A time you explained, blamed or waited, instead of owning it.",
+    "then": "What would you do differently now?"
    }
   },
   {
@@ -60,6 +65,11 @@
      "Do you take on new tasks and changes willingly, or resist them?",
      "Do you get on with it, or wait to be pushed?"
     ]
+   },
+   "lookBack": {
+    "showAfter": "cando",
+    "question": "When did you last say “we can’t” or “we don’t do that” as your first answer?",
+    "then": "What would you do differently now?"
    }
   },
   {
@@ -86,6 +96,11 @@
      "If you have a problem with someone, do you tell them, or tell everyone else?",
      "Do you reply, turn up and do what you said you would?"
     ]
+   },
+   "lookBack": {
+    "showAfter": "easy",
+    "question": "When did you last make something harder for a customer or a colleague, because it made it easier for you?",
+    "then": "What would you do differently now?"
    }
   },
   {
@@ -107,6 +122,11 @@
      "Is your work right first time, or does someone have to send it back?",
      "Do you work with urgency, or leave it for tomorrow?"
     ]
+   },
+   "lookBack": {
+    "showAfter": "fpap",
+    "question": "When were you last chased to finish something, or asked to redo work that was not right first time?",
+    "then": "What would you do differently now?"
    }
   },
   {
@@ -133,6 +153,11 @@
      "Do you suggest better ways of doing things, or keep them to yourself?",
      "When you are given feedback, do you act on it?"
     ]
+   },
+   "lookBack": {
+    "showAfter": "onepct",
+    "question": "When did you last see a problem or a better way and say nothing, or moan about it instead of raising it?",
+    "then": "What would you do differently now?"
    }
   }
  ],
@@ -140,6 +165,8 @@
  "commitment": {
   "showAfter": "expect",
   "pick": "Which value will you work on most?",
-  "text": "One thing I will do differently"
- }
+  "text": "One thing I will do differently",
+  "pledge": "I commit to working to all five Kensite values, every day: Above the Line, Can Do, Good to Deal With, Finished Properly at Pace, and 1% Better Every Day."
+ },
+ "lookBackHelp": "Be honest. Everyone has a time like this. Seeing it in yourself is how you change it."
 }

@@ -40,12 +40,12 @@
         {
           "columns": [
             [
-              {"big": "12"},
-              {"text": "scored questions, each one a real situation at Kensite. What would a Kensite person do? 80% to pass, which is 10 of the 12."}
+              {"big": "13"},
+              {"text": "scored questions, each one a real situation at Kensite. What would a Kensite person do? 80% to pass, which is 11 of the 13."}
             ],
             [
               {"big": "5"},
-              {"text": "values to check yourself against. A question before each one, and three after it. These are not scored."}
+              {"text": "values to check yourself against. A question before each one, three after it, and one on a time you fell short of it. These are not scored."}
             ],
             [
               {"big": "1"},
