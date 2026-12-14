@@ -41,6 +41,8 @@ Any static host works: upload the contents of `app/` as they are. There is no bu
 
 **GitHub Pages.** Create a repository (or a folder in the induction app's repository), copy in the contents of `app/`, and turn on Pages for that branch and folder. The link is then `https://<account>.github.io/<repository>/` or `.../reinduction/`. Pages serves over https, which the Copy buttons need.
 
+After a push, the live site updates in about a minute. Browsers can keep the old app files for up to 10 minutes, so press Ctrl+Shift+R to see a change straight away.
+
 `index.html` carries `noindex`, so search engines are asked not to list it.
 
 ## Change things
