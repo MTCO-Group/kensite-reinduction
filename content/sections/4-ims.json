@@ -1,0 +1,757 @@
+{
+  "section": 4,
+  "title": "The IMS",
+  "practicalAfter": "coratry",
+  "slides": [
+    {
+      "id": "cover",
+      "look": "green",
+      "blocks": [
+        {"eyebrow": "Re-induction | Section 4 of 6"},
+        {"title": "The IMS"},
+        {"lede": "One way of working. Everyone owns it."},
+        {"footer": "Kensite Services Ltd | Re-induction"}
+      ]
+    },
+    {
+      "id": "what",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "The IMS: the Kensite Way of doing things"},
+        {"text": "IMS stands for Integrated Management System. It is how we do everything in the business, written down in one place: one system that covers all three of our ISO standards."},
+        {
+          "columns": [
+            [
+              {"stat": "ISO 9001"},
+              {"text": "Quality. We do what we promised the customer, the same way, every time."}
+            ],
+            [
+              {"stat": "ISO 14001"},
+              {"text": "Environment. We know how our work affects the environment, and we control it."}
+            ],
+            [
+              {"stat": "ISO 45001"},
+              {"text": "Health and safety. Everyone goes home safe. Certified in November 2026."}
+            ]
+          ]
+        },
+        {"callout": "Being certified means an independent auditor checks, every year, that we do what we say we do. Many customers will only hire from a business that has it."}
+      ]
+    },
+    {
+      "id": "folder",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "Inside the IMS folder"},
+        {
+          "table": {
+            "header": ["Folder", "What is in it"],
+            "rows": [
+              [
+                {"bold": "01. IMS Documents"},
+                "The IMS manual and the main registers: risks, objectives, legal"
+              ],
+              [{"bold": "02. IMS Processes"}, "The SOPs: how each job is done"],
+              [{"bold": "03. IMS Forms and Templates"}, "The blank forms and templates you fill in"],
+              [{"bold": "05. Kensite Policies"}, "Every current policy"],
+              [{"bold": "06. 1% Better"}, "The 1% Better Log and what has been improved"],
+              [
+                {"bold": "10. Health and Safety"},
+                "Risk assessments, COSHH, method statements, toolbox talks, first aid, the H&S Committee"
+              ],
+              [
+                {"bold": "11. Certificates and Insurances"},
+                "Our ISO certificates and insurance documents, for when a customer asks"
+              ],
+              [{"bold": "12. Training"}, "The Training Matrix and training records"],
+              [
+                {"bold": "Master IMS Register"},
+                "The index of every live document. Start here if you are lost"
+              ]
+            ]
+          }
+        },
+        {"small": "On SharePoint: 01 The Kensite Way - Our IMS. Other folders hold audits, suppliers, maintenance, vehicles and planning. Anything in an Archive folder is out of date."}
+      ]
+    },
+    {
+      "id": "twoways",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "Two ways to find anything"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Ask Cora"},
+                {"text": "Cora is there to make the IMS easier to use. Message her on Teams, ask in your own words, and she finds the SOP, policy or form for you."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Go to the folder"},
+                {"text": "Everything Cora uses is in the IMS folder on SharePoint. If Cora is not working, or you want to look for yourself, it is all there."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Ask your Line Manager"},
+                {"text": "If you cannot find it either way, ask. Nobody expects you to know the whole system by heart."}
+              ]
+            }
+          ]
+        },
+        {"callout": "It is a big system until you know your way around. You do not need to learn it all. You need to know it is there, and how to ask."}
+      ]
+    },
+    {
+      "id": "where",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "Where everything lives"},
+        {
+          "grid": [
+            {
+              "content": [
+                {"heading": "SharePoint"},
+                {"text": "01 The Kensite Way - Our IMS. The full system: policies, SOPs, forms, risk assessments and registers."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Breathe"},
+                {"text": "Every current policy, on your own account. Open it at any time from a phone, tablet or computer."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Cora"},
+                {"text": "Our AI assistant for everything compliance. Ask her on Teams and she finds the SOP or document for you."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "H&S notice board"},
+                {"text": "The health and safety policy, risk assessments, the actions log and what we have learned from incidents."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Master IMS Register"},
+                {"text": "The index of every live document, with its version and owner. Changes are on its Change Control log."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Your Line Manager"},
+                {"text": "If you cannot find it, ask. That is always the right thing to do."}
+              ]
+            }
+          ]
+        },
+        {"callout": "You do not need to know the whole system. You need to know where to look."}
+      ]
+    },
+    {
+      "id": "docs",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "What is in the IMS"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Policies"},
+                {"text": "The rules and what Kensite commits to. Numbered PO, for example PO18 Health and Safety. Folder 05. Kensite Policies, and on Breathe."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "SOPs"},
+                {"text": "Standard Operating Procedures: how a job is done, step by step, and who does it. Numbered SOP. Folder 02. IMS Processes."}
+              ]
+            }
+          ]
+        },
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Forms and templates"},
+                {"text": "What you fill in to record the work, for example HS10 for an accident. Folder 03. IMS Forms and Templates."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Registers and logs"},
+                {"text": "The live records: training, risks, actions, the 1% Better Log. Indexed on the Master IMS Register."}
+              ]
+            }
+          ]
+        },
+        {"callout": "A policy says what the rule is. An SOP says how to do it. A form or register proves it was done."}
+      ]
+    },
+    {
+      "id": "sopwhat",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "SOPs: how to do the job"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "What an SOP is"},
+                {"text": "SOP stands for Standard Operating Procedure. Put simply, it is how to do something at Kensite: the steps, who does each one, the documents to use and the deadline that matters."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Each role has its own set"},
+                {"text": "You do not need to know every SOP. You need to know the ones for your role. If you are not sure which they are, ask your Line Manager."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Why they matter"},
+                {"text": "An SOP is the agreed way. Following it means the job is done right first time, the same way, whoever does it. If an SOP is wrong or out of date, say so and it gets fixed."}
+              ]
+            }
+          ]
+        },
+        {"callout": "Not sure how to do something? There is probably an SOP for it. Ask Cora, look in folder 02. IMS Processes, or ask your Line Manager."}
+      ]
+    },
+    {
+      "id": "sops",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "SOPs: some examples"},
+        {
+          "table": {
+            "header": ["The question", "The SOP that answers it"],
+            "rows": [
+              [{"bold": "How do I off-hire a unit?"}, "SOP-H2O-14 Off-Hire"],
+              [{"bold": "How do I deal with a breakdown?"}, "SOP-H2O-07 Breakdowns"],
+              [{"bold": "How do I chase an overdue invoice?"}, "SOP-O2C-03 Credit Control"],
+              [{"bold": "How do I handle an invoice query?"}, "SOP-O2C-04 Query and Dispute Management"],
+              [{"bold": "How do I set up a new supplier?"}, "SOP-P2P-01 Supplier Approval and Onboarding"],
+              [{"bold": "How do I onboard a new starter?"}, "SOP-R2E-12 Onboarding and Probation"],
+              [{"bold": "How do I handle a customer complaint?"}, "SOP-GOV-07 Customer Complaint Handling"],
+              [{"bold": "How do I report an accident?"}, "SOP-I2C-01 Accident and Incident Reporting"]
+            ]
+          }
+        },
+        {"small": "The letters show the area: H2O hiring, O2C customers and getting paid, P2P buying, R2E people, A2R assets, I2C when something goes wrong, GOV running the system. Some older procedures are still numbered CP and are being replaced by SOPs."}
+      ]
+    },
+    {
+      "id": "must",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "You must work to the published SOPs"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "It is not optional"},
+                {"text": "The published SOP is how the job is done at Kensite. Not the way it used to be done, and not your own version of it."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Know yours"},
+                {"text": "Familiarise yourself with the policies and SOPs for your role. Policies are on Breathe. Policies and SOPs are both in the IMS folder on SharePoint: 01 The Kensite Way - Our IMS."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Your job description and the SOPs"},
+                {"text": "Your job description says what your role owns. The SOPs say how it is done. Make sure you are working to both."}
+              ]
+            }
+          ]
+        },
+        {"callout": "Not sure? Ask. Ask Cora or your Line Manager before you do it."},
+        {"small": "If an SOP is wrong or out of date, say so and it gets fixed. Until it changes, we work to it."}
+      ]
+    },
+    {
+      "id": "current",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "Always work from the current version"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Do"},
+                {
+                  "list": [
+                    "Open the document from SharePoint or Breathe each time",
+                    "Check it is on the Master IMS Register",
+                    "Tell your Line Manager if a procedure is wrong or out of date, so it gets fixed"
+                  ]
+                }
+              ]
+            },
+            {
+              "accent": "grey",
+              "content": [
+                {"heading": "Do not"},
+                {
+                  "list": [
+                    "Work from an old printout",
+                    "Keep your own copy saved on your computer",
+                    "Carry on with a procedure you know is wrong"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {"callout": "If it is not on the register, it is not current."}
+      ]
+    },
+    {
+      "id": "pol1",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "The policies: how we behave"},
+        {
+          "table": {
+            "header": ["Ref", "Policy", "What is in it"],
+            "rows": [
+              [{"bold": "PO22"}, "The Kensite Way", "Our five values and the standards we hold each other to"],
+              [{"bold": "PO03"}, "Bullying and Harassment", "What is not acceptable, and how to raise it"],
+              [{"bold": "PO10"}, "Equal Opportunities", "Fair treatment for everyone, in every decision"],
+              [
+                {"bold": "PO02"},
+                "Anti-Bribery and Anti-Corruption",
+                "Gifts, hospitality and what must never be offered or taken"
+              ],
+              [
+                {"bold": "PO21"},
+                "Anti-Slavery and Human Trafficking",
+                "Our stance, and what to do if you have a concern"
+              ],
+              [{"bold": "PO16"}, "Whistleblowing", "How to report serious wrongdoing"],
+              [
+                {"bold": "PO08"},
+                "Confidentiality and Privacy",
+                "Keeping business, customer and people information private"
+              ],
+              [{"bold": "PO05"}, "Data Protection", "How personal data is handled"],
+              [
+                {"bold": "PO07"},
+                "IT, Communications and AI",
+                "Using Company systems, email, phones and AI tools"
+              ]
+            ]
+          }
+        },
+        {"small": "Every policy is on your Breathe account and in the IMS on SharePoint, folder 05. Kensite Policies."}
+      ]
+    },
+    {
+      "id": "pol2",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "The policies: your employment"},
+        {
+          "table": {
+            "header": ["Ref", "Policy", "What is in it"],
+            "rows": [
+              [
+                {"bold": "PO12"},
+                "Holiday Entitlement and Conditions",
+                "Booking leave, notice and the Christmas shutdown"
+              ],
+              [{"bold": "PO13"}, "Absence and Lateness", "Reporting absence, fit notes and timekeeping"],
+              [{"bold": "PO24"}, "Family Leave", "Maternity, paternity, adoption and other family leave"],
+              [{"bold": "PO27"}, "Flexible and Home Working", "How to ask, and how requests are decided"],
+              [{"bold": "PO23"}, "Expenses and Business Travel", "What can be claimed, and how"],
+              [
+                {"bold": "PO09"},
+                "Training and Development",
+                "How training is identified, booked and recorded"
+              ],
+              [
+                {"bold": "PO25"},
+                "Performance Management and Appraisal",
+                "How performance is reviewed and supported"
+              ],
+              [{"bold": "PO11"}, "Grievance", "How to raise a complaint about your work or treatment"],
+              [
+                {"bold": "PO06"},
+                "Disciplinary, Dismissal and Capability",
+                "How conduct and performance concerns are handled"
+              ],
+              [{"bold": "PO26"}, "Recruitment and Selection", "How we hire, fairly and consistently"]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "pol3",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "The policies: safety, health and environment"},
+        {
+          "table": {
+            "header": ["Ref", "Policy", "What is in it"],
+            "rows": [
+              [{"bold": "PO18"}, "Health and Safety Policy", "Our commitment to safe and healthy work"],
+              [
+                {"bold": "PO18c"},
+                "Health and Safety Arrangements",
+                "Who does what, and how safety is managed day to day"
+              ],
+              [
+                {"bold": "PO17"},
+                "IMS Policy: Quality and Environmental",
+                "Our commitments on quality and the environment"
+              ],
+              [{"bold": "PO01"}, "Alcohol and Drugs", "The rules on alcohol, drugs and being fit for work"],
+              [{"bold": "PO14"}, "No Smoking", "Where and when smoking and vaping are allowed"],
+              [{"bold": "PO19"}, "Stress Management", "How work-related stress is spotted and supported"],
+              [{"bold": "PO28"}, "Thermal Comfort", "Keeping comfortable at work in heat and cold"]
+            ]
+          }
+        },
+        {"callout": "Do this today: open Breathe, find the policies and look through each one. If anything is unclear, ask your Line Manager or Cora."}
+      ]
+    },
+    {
+      "id": "part",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "Your part: four things everyone does"},
+        {
+          "steps": [
+            {
+              "number": "1",
+              "heading": "Work to the standard",
+              "text": "Follow the risk assessment, method statement and procedure for your job."
+            },
+            {
+              "number": "2",
+              "heading": "Use the controls",
+              "text": "Do the pre-use check. Use the guards, barriers, walkways and PPE provided."
+            },
+            {
+              "number": "3",
+              "heading": "Report what you see",
+              "text": "Near misses, hazards, defects, accidents and ideas."
+            },
+            {
+              "number": "4",
+              "heading": "Stop if it is unsafe",
+              "text": "You have the right to stop any work you think is unsafe."
+            }
+          ]
+        },
+        {"callout": "Nobody at Kensite is penalised for stopping work or for raising a concern."}
+      ]
+    },
+    {
+      "id": "training",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "Toolbox talks and your training"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Toolbox talks"},
+                {"text": "Short briefings on one safety or quality topic. Going to them and signing the register is part of the job, not an extra. They are saved in 10. Health and Safety, Toolbox Talks."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "The Training Matrix"},
+                {"text": "The record of the training, licences and cards everyone holds, and when each one runs out. It is in folder 12. Training."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Your part"},
+                {
+                  "list": [
+                    "Turn up to every talk and every course booked for you",
+                    "Keep your own training in date",
+                    "Tell your Line Manager if something has lapsed",
+                    "Never do a job you have not been trained for"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {"callout": "The standard from day one: every toolbox talk attended, every register signed."}
+      ]
+    },
+    {
+      "id": "enviro",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "Your job and the environment"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "What an aspect is"},
+                {"text": "An environmental aspect is a way our work can affect the environment: waste, effluent, fuel and oil, paint and spray, energy and water."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Where they are written down"},
+                {"text": "On the Aspects Register (EMS01), with the control for each one. Your Line Manager shows you the ones that apply to your job."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Your part"},
+                {
+                  "list": [
+                    "Put waste in the right skip or bin",
+                    "Keep spills out of the drains and report them",
+                    "Switch off what you are not using",
+                    "Report anything that does not look right"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {"callout": "An auditor may ask you which environmental aspects apply to your job. Make sure you have been shown."}
+      ]
+    },
+    {
+      "id": "better",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "How things get better: the 1% Better Log"},
+        {
+          "steps": [
+            {
+              "number": "1",
+              "heading": "You spot it",
+              "text": "A problem, a complaint, a near miss or a smarter way of doing something."
+            },
+            {
+              "number": "2",
+              "heading": "You tell Cora",
+              "text": "Message Cora on Teams. It is in the 1% Better Log in seconds."
+            },
+            {
+              "number": "3",
+              "heading": "Cora asks why",
+              "text": "A few short questions to get to the root cause. No blame."
+            },
+            {
+              "number": "4",
+              "heading": "Cora chases it to done",
+              "text": "An owner, a date and a checked fix. Nothing sits open."
+            }
+          ]
+        },
+        {"callout": "Small fixes, every day, by everyone. That is the value 1% Better Every Day, working as a system."}
+      ]
+    },
+    {
+      "id": "cora",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "Meet Cora"},
+        {"tagline": "Spot it. Tell Cora. Cora asks why. Cora chases it to done."},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Who Cora is"},
+                {"text": "Cora is our AI assistant for everything compliance. She lives in Microsoft Teams. Tell her about a problem and she runs it through the 1% Better Log. Ask her how something is done and she finds the SOP for you. If she is not available, it is all in the IMS folder."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "How to reach her"},
+                {
+                  "list": [
+                    "Office based: open Teams on your computer",
+                    "Operational: open Teams on your own tablet",
+                    "Find Cora in your chats",
+                    "Type what you have seen, or what you need, in your own words"
+                  ]
+                }
+              ]
+            },
+            {
+              "content": [
+                {"heading": "What to use her for"},
+                {
+                  "list": [
+                    "Something that went wrong, or nearly did",
+                    "An idea that would save time or money",
+                    "“How do I do this?” and she finds the SOP",
+                    "“Where is this form?” and she points you to it"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {"callout": "Try it now. Open Teams, find Cora and say hello. Then, this week, tell her one thing you have noticed."}
+      ]
+    },
+    {
+      "id": "coratry",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "Now try Cora for real"},
+        {"tagline": "Do these three things now, before you go on. It takes about five minutes."},
+        {
+          "steps": [
+            {
+              "number": "1",
+              "heading": "Say hello",
+              "text": "Open Teams, find Cora and type: “Hi Cora. What can you help me with?”"
+            },
+            {
+              "number": "2",
+              "heading": "Ask how something is done",
+              "text": "Type: “What do I do if there is a serious accident?” Read her answer and open the SOP she points you to."
+            },
+            {
+              "number": "3",
+              "heading": "Ask one of your own",
+              "text": "Ask her something you want to know about your own job, such as: “Which SOPs cover my role?”"
+            }
+          ]
+        },
+        {"callout": "Your target for this week: log one more thing you have noticed with Cora, and one near miss or hazard with the QR code. Real ones, from what you see as you work."},
+        {"small": "The next two questions are not answered on these slides. You will need to ask Cora. If she is not working, tell your Line Manager and carry on."}
+      ]
+    },
+    {
+      "id": "goals",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "What the system is aiming at this year"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Safety and people"},
+                {
+                  "list": [
+                    "At least five near miss and observation reports a month",
+                    "H&S Committee meets every quarter",
+                    "Every role with a job description and weekly numbers"
+                  ]
+                }
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Customers"},
+                {
+                  "list": [
+                    "Every account has a named owner",
+                    "Credit notes at 1% of invoicing or less",
+                    "Service measured against the Kensite standards"
+                  ]
+                }
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Operations"},
+                {
+                  "list": [
+                    "Fleet utilisation at 85%",
+                    "Every unit photographed in and out",
+                    "A damage report on every return"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {"callout": "Goals run to 30 June 2027. Each one has an owner and a measure on the objectives register."}
+      ]
+    },
+    {
+      "id": "audit",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "If an auditor asks you"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "What is the health and safety policy?"},
+                {"text": "PO18. We provide safe and healthy work, remove hazards, follow the law, involve our people and keep improving."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "How do you report a near miss?"},
+                {"text": "Tell your Line Manager or scan the QR code. Accidents go on form HS10 the same day."}
+              ]
+            }
+          ]
+        },
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "What are the hazards in your job?"},
+                {"text": "They are in the risk assessment for your work, with the controls. If you have not seen yours, ask today."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Where would you find a policy?"},
+                {"text": "On my Breathe account, or in the IMS on SharePoint: 01 The Kensite Way - Our IMS."}
+              ]
+            }
+          ]
+        },
+        {"callout": "An auditor is on site at least once a year and may talk to anyone. Audits are how we check we do what we say we do."}
+      ]
+    },
+    {
+      "id": "next",
+      "look": "grey",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "That is section 4"},
+        {"next": "Next: your result for this section. 80% to pass."},
+        {"next": "Then section 5: Safety Essentials."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+ "section": 2,
+ "title": "The Kensite Way: your answers",
+ "version": 1,
+ "notice": "These questions are not scored. Your answers print on your re-induction record, which goes to your Line Manager and HR. Answer for how you work now.",
+ "scale": [
+  "Most of the time",
+  "More often than not",
+  "Sometimes",
+  "Rarely"
+ ],
+ "values": [
+  {
+   "value": "Above the Line",
+   "before": {
+    "showBefore": "wclip1",
+    "question": "Think of the last thing that went wrong at work. What did you do first?",
+    "options": [
+     "Sorted it",
+     "Told someone and left it with them",
+     "Explained why it was not my fault",
+     "Waited to see what happened"
+    ]
+   },
+   "afterClip": {
+    "showAfter": "wclip1",
+    "question": "When did you last see someone own a problem that was not theirs?",
+    "type": "text"
+   },
+   "check": {
+    "showAfter": "atl",
+    "questions": [
+     "When something goes wrong, do you own it, or explain why it was not your fault?",
+     "Do you raise a problem early, or after the event?",
+     "Do you bring results, or reasons?"
+    ]
+   }
+  },
+  {
+   "value": "Can Do",
+   "before": {
+    "showBefore": "wclip2",
+    "question": "A customer asks for something we do not normally do. What is your first reaction?",
+    "options": [
+     "Find a way, and price it",
+     "Ask someone else to decide",
+     "Say we do not do that",
+     "It depends who is asking"
+    ]
+   },
+   "afterClip": {
+    "showAfter": "wclip2",
+    "question": "What did the hot dog cost, and what was it worth to the customer?",
+    "type": "text"
+   },
+   "check": {
+    "showAfter": "cando",
+    "questions": [
+     "When something is difficult, do you find a way, or find a reason it cannot be done?",
+     "Do you take on new tasks and changes willingly, or resist them?",
+     "Do you get on with it, or wait to be pushed?"
+    ]
+   }
+  },
+  {
+   "value": "Good to Deal With",
+   "before": {
+    "showBefore": "wclip3",
+    "question": "Someone asks if you can hit a deadline, and you do not think you can. What do you usually say?",
+    "options": [
+     "“No problem”, and hope",
+     "“I’m not sure, but I might”",
+     "“No, I cannot. This is what is more realistic”",
+     "Nothing, and see how it goes"
+    ]
+   },
+   "afterClip": {
+    "showAfter": "wclip3",
+    "question": "Humble, hungry, smart. Which comes most naturally to you, and which will you work at?",
+    "type": "text"
+   },
+   "check": {
+    "showAfter": "gtdw",
+    "questions": [
+     "Are you the same with colleagues as you are with customers?",
+     "If you have a problem with someone, do you tell them, or tell everyone else?",
+     "Do you reply, turn up and do what you said you would?"
+    ]
+   }
+  },
+  {
+   "value": "Finished Properly, at Pace",
+   "before": {
+    "showBefore": "fpwheel",
+    "question": "In the last month, how often did someone have to chase you for something?",
+    "options": [
+     "Never",
+     "Once or twice",
+     "Most weeks",
+     "Most days"
+    ]
+   },
+   "check": {
+    "showAfter": "fpap",
+    "questions": [
+     "Does someone have to chase you, or is it done before they ask?",
+     "Is your work right first time, or does someone have to send it back?",
+     "Do you work with urgency, or leave it for tomorrow?"
+    ]
+   }
+  },
+  {
+   "value": "1% Better Every Day",
+   "before": {
+    "showBefore": "wclip5",
+    "question": "When did you last tell Cora, or your Line Manager, about a problem or a better way?",
+    "options": [
+     "This week",
+     "This month",
+     "Longer ago",
+     "Never"
+    ]
+   },
+   "afterClip": {
+    "showAfter": "wclip5",
+    "question": "What is one small thing you could make better this month?",
+    "type": "text"
+   },
+   "check": {
+    "showAfter": "onepct",
+    "questions": [
+     "When you spot a problem, do you tell Cora, or moan about it?",
+     "Do you suggest better ways of doing things, or keep them to yourself?",
+     "When you are given feedback, do you act on it?"
+    ]
+   }
+  }
+ ],
+ "checkHelp": "For each one, pick how often the first half is true of you.",
+ "commitment": {
+  "showAfter": "expect",
+  "pick": "Which value will you work on most?",
+  "text": "One thing I will do differently"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "section": 3,
+ "title": "How You’re Appraised",
+ "version": 1,
+ "passMark": 10,
+ "questions": [
+  {
+   "question": "How often does everyone who has passed probation have an appraisal?",
+   "options": {
+    "A": "Every month",
+    "B": "Once a year",
+    "C": "Every two years",
+    "D": "Only when something has gone wrong"
+   },
+   "answer": "B",
+   "slide": "How it runs",
+   "n": 1,
+   "afterSlide": "year"
+  },
+  {
+   "question": "When do HR26 Appraisal and HR29 Annual Employee Check-in reach you?",
+   "options": {
+    "A": "On the day of the meeting",
+    "B": "The day before the meeting",
+    "C": "At least one week before the meeting",
+    "D": "After the meeting"
+   },
+   "answer": "C",
+   "slide": "How it runs",
+   "n": 2,
+   "afterSlide": "year"
+  },
+  {
+   "question": "Which boxes on HR26 do you complete?",
+   "options": {
+    "A": "None. Your Line Manager completes the form",
+    "B": "The boxes with no green edge",
+    "C": "Every box on the form",
+    "D": "The boxes with a green edge"
+   },
+   "answer": "D",
+   "slide": "Your part of the forms",
+   "n": 3,
+   "afterSlide": "forms"
+  },
+  {
+   "question": "Under How work is going, you mark a line Want to discuss. What happens?",
+   "options": {
+    "A": "It is talked through at the appraisal",
+    "B": "It lowers your score",
+    "C": "It goes straight to the Managing Director",
+    "D": "Nothing, it is for your own notes"
+   },
+   "answer": "A",
+   "slide": "Your part of the forms",
+   "n": 4,
+   "afterSlide": "forms"
+  },
+  {
+   "question": "Your Line Manager scores a line of your job description 3. What does that mean?",
+   "options": {
+    "A": "Not met",
+    "B": "Partly met",
+    "C": "Met",
+    "D": "Met, and could show someone else"
+   },
+   "answer": "C",
+   "slide": "What you are appraised on",
+   "n": 5,
+   "afterSlide": "measured"
+  },
+  {
+   "question": "How many lines on the values does your Line Manager answer on HR34, and what goes with each one?",
+   "options": {
+    "A": "5 lines, with no examples",
+    "B": "10 lines, with a score out of ten",
+    "C": "20 lines, with a signature",
+    "D": "15 lines, with an example for every line"
+   },
+   "answer": "D",
+   "slide": "The 15 lines on the values",
+   "n": 6,
+   "afterSlide": "lines"
+  },
+  {
+   "question": "What is the bar for the five values?",
+   "options": {
+    "A": "++ on all five",
+    "B": "Any mix of ++ and +, no more than one +/−, never a −",
+    "C": "No more than two values marked −",
+    "D": "A + on at least three"
+   },
+   "answer": "B",
+   "slide": "From answers to a mark",
+   "n": 7,
+   "afterSlide": "marks"
+  },
+  {
+   "question": "A colleague keeps leaving jobs half finished and it is affecting your work. What do you do first?",
+   "options": {
+    "A": "Tell them directly and calmly, and aim it at the problem",
+    "B": "Say nothing and put it on their HR27",
+    "C": "Tell the rest of the team",
+    "D": "Wait for their appraisal"
+   },
+   "answer": "A",
+   "slide": "Straight and Fair, all year",
+   "n": 8,
+   "afterSlide": "straight"
+  },
+  {
+   "question": "You are completing HR27 for a colleague. On one value you have not seen enough of their work to judge. What do you do?",
+   "options": {
+    "A": "Guess",
+    "B": "Mark it Rarely",
+    "C": "Tick Not seen enough to say",
+    "D": "Ask other people what they think"
+   },
+   "answer": "C",
+   "slide": "When you are asked about a colleague",
+   "n": 9,
+   "afterSlide": "hr27"
+  },
+  {
+   "question": "Which of these is an appraisal result of on the bar?",
+   "options": {
+    "A": "Every job description line scored 3 or 4, the values on the bar and the weekly number at target",
+    "B": "The values on the bar, whatever the job description scores",
+    "C": "The weekly number at target, whatever the values marks",
+    "D": "No lates in the period"
+   },
+   "answer": "A",
+   "slide": "The result",
+   "n": 10,
+   "afterSlide": "result"
+  },
+  {
+   "question": "A plan is not met. Who can give a warning?",
+   "options": {
+    "A": "Your Line Manager, at the final review",
+    "B": "Only a formal hearing under PO06, arranged by the Managing Director",
+    "C": "HR Admin",
+    "D": "The three colleagues who completed HR27"
+   },
+   "answer": "B",
+   "slide": "If you are below the bar",
+   "n": 11,
+   "afterSlide": "below"
+  },
+  {
+   "question": "You want to build a career at Kensite. What should you do?",
+   "options": {
+    "A": "Wait to be noticed",
+    "B": "Keep it to yourself until a job is advertised",
+    "C": "Ask a colleague to mention it for you",
+    "D": "Tell your Line Manager, raise it at your appraisal, and show excellence in your job description and the values"
+   },
+   "answer": "D",
+   "slide": "Your role and your career",
+   "n": 12,
+   "afterSlide": "career"
+  }
+ ],
+ "howAsked": "Each question is shown straight after the slide named in afterSlide. The section result is shown after the last slide."
+}

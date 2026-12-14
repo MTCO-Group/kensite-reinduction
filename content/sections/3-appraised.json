@@ -1,0 +1,482 @@
+{
+  "section": 3,
+  "title": "How You’re Appraised",
+  "slides": [
+    {
+      "id": "cover",
+      "look": "green",
+      "blocks": [
+        {"eyebrow": "Re-induction | Section 3 of 6"},
+        {"title": "How You’re Appraised"},
+        {"lede": "Once a year. The same standard for everyone. No surprises."},
+        {"footer": "Kensite Services Ltd | Re-induction"}
+      ],
+      "notes": "Sources: PO22 The Kensite Way v3, PO25 Performance Management and Appraisal Policy v2, SOP-R2E-06 v1, HR26 V3, HR27 V2, HR29, HR34 V1."
+    },
+    {
+      "id": "why",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 3 of 6 | How You’re Appraised"},
+        {"heading": "No surprises"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "You know the standard"},
+                {"text": "Your job description, your weekly number and the five values. These are what you are appraised on."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "You see the forms first"},
+                {"text": "The appraisal forms reach you at least one week before the meeting, and you complete your part first."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "You have heard it already"},
+                {"text": "Feedback is given through the year, directly and in the moment. The appraisal brings it together."}
+              ]
+            }
+          ]
+        },
+        {"callout": "An appraisal is an honest conversation about the year. Nothing in it should be news."}
+      ]
+    },
+    {
+      "id": "year",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 3 of 6 | How You’re Appraised"},
+        {"heading": "How it runs"},
+        {
+          "wordSteps": [
+            {
+              "number": "A week before",
+              "heading": "The forms arrive",
+              "text": "Your Line Manager sends you HR26 Appraisal and HR29 Annual Employee Check-in, at least one week before the meeting."
+            },
+            {
+              "number": "Before the meeting",
+              "heading": "You go first",
+              "text": "You complete your part and return both forms. Then your Line Manager completes theirs."
+            },
+            {
+              "number": "The meeting",
+              "heading": "Talk it through",
+              "text": "In private, normally one to two hours. You compare both sets of scores and talk through the differences."
+            },
+            {
+              "number": "Five working days",
+              "heading": "The record",
+              "text": "The completed record is shared with you. You add your comments, you both sign and you keep a copy."
+            }
+          ]
+        },
+        {"callout": "Everyone who has passed probation has an appraisal once a year, led by their Line Manager."}
+      ],
+      "notes": "PO25 section 6 and SOP-R2E-06 steps 2 to 4."
+    },
+    {
+      "id": "forms",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 3 of 6 | How You’re Appraised"},
+        {"heading": "Your part of the forms"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "HR26 Appraisal: the green edge boxes are yours"},
+                {
+                  "list": [
+                    "What has gone well, what has been hardest, and anything else you want to raise",
+                    "How work is going: six lines, each marked Fine or Want to discuss",
+                    "Where you want your role or career to go, and training you would like",
+                    "A score from 1 to 4 on each line of your job description",
+                    "Your own mark on each of the five values"
+                  ]
+                }
+              ]
+            },
+            {
+              "content": [
+                {"heading": "HR29 Annual Employee Check-in: once a year"},
+                {
+                  "list": [
+                    "Your personal details",
+                    "Right to work and driving",
+                    "Fitness to work",
+                    "Training and support",
+                    "Policies",
+                    "PPE and any safety concerns"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {"callout": "Anything you mark Want to discuss is talked through at the appraisal."}
+      ],
+      "notes": "HR26 V3 page 1 and SOP-R2E-06, The Appraisal Forms."
+    },
+    {
+      "id": "measured",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 3 of 6 | How You’re Appraised"},
+        {"heading": "What you are appraised on"},
+        {
+          "grid": [
+            {
+              "content": [
+                {"heading": "Your job description"},
+                {"text": "Every line, scored 1 to 4 by you and by your Line Manager."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Your weekly number"},
+                {"text": "Where your role has one: the target, and the weeks at target."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "The five values"},
+                {"text": "Your own mark, three colleagues’ marks and your Line Manager’s."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Attendance and timekeeping"},
+                {"text": "Lates and absence occasions in the period."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Gets it, Wants it, Able to do it"},
+                {"text": "A Yes on all three is the standard for holding any role here."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Your plans"},
+                {"text": "Career, development and your objectives for the coming year."}
+              ]
+            }
+          ]
+        },
+        {"callout": "Job description scores: 1 Not met. 2 Partly met. 3 Met. 4 Met, and could show someone else. Any line your Line Manager scores under 3 gets an action."}
+      ],
+      "notes": "HR26 V3 sections 1 to 7. Gets it, Wants it, Able to do it: PO22 section 7 and HR34."
+    },
+    {
+      "id": "lines",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 3 of 6 | How You’re Appraised"},
+        {"heading": "The 15 lines on the values"},
+        {
+          "table": {
+            "header": ["Value", "What we see", "What we see", "What we see"],
+            "rows": [
+              [
+                {"bold": "Above the Line"},
+                "Owns their mistakes and puts them right, without blaming others",
+                "Raises problems early, not after the event",
+                "Gives results, not reasons"
+              ],
+              [
+                {"bold": "Can Do"},
+                "Finds a way to get the job done when something is difficult",
+                "Takes on new tasks and changes willingly",
+                "Gets on with the job without needing to be pushed"
+              ],
+              [
+                {"bold": "Good to Deal With"},
+                "Polite and professional with customers, suppliers and colleagues",
+                "Works well with the rest of the team",
+                "Replies, turns up and does what they said they would"
+              ],
+              [
+                {"bold": "Finished Properly, at Pace"},
+                "Finishes tasks without being chased",
+                "Work is complete and accurate first time",
+                "Meets deadlines"
+              ],
+              [
+                {"bold": "1% Better Every Day"},
+                "Suggests better ways of doing things",
+                "Logs improvements with Cora and near misses with the QR codes",
+                "Takes feedback on board and acts on it"
+              ]
+            ]
+          }
+        },
+        {"callout": "Your Line Manager answers all 15 on HR34 Values Questionnaire, with an example for every line."}
+      ],
+      "notes": "HR34 V1, lines 1 to 15, word for word."
+    },
+    {
+      "id": "marks",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 3 of 6 | How You’re Appraised"},
+        {"heading": "From answers to a mark"},
+        {
+          "table": {
+            "header": ["How often we see it", "Mark", "What it means", "What happens"],
+            "rows": [
+              [
+                {"bold": "Most of the time"},
+                {"mark": "++"},
+                "Lives it most of the time. A role model for this value.",
+                "Recognised, publicly and in reviews."
+              ],
+              [
+                {"bold": "More often than not"},
+                {"mark": "+"},
+                "Reliably lives it.",
+                "On the bar. Keep going."
+              ],
+              [
+                {"bold": "Sometimes"},
+                {"mark": "+/−"},
+                "Sometimes does, sometimes does not.",
+                "Coached, supported and expected to move up."
+              ],
+              [
+                {"bold": "Rarely"},
+                {"mark": "−"},
+                "Does not live it most of the time.",
+                "Addressed, informally or formally depending on the facts."
+              ]
+            ]
+          }
+        },
+        {"callout": "The three lines for each value are averaged to give its mark. The bar: any mix of ++ and +, no more than one +/−, never a −. Plus a Yes on all three: Gets it, Wants it, Able to do it."}
+      ],
+      "notes": "Marks and the bar: PO22 section 7. Averaging: HR34 V1. Your Line Manager’s own marks decide whether the values are on the bar (PO25 section 6.1)."
+    },
+    {
+      "id": "straight",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 3 of 6 | How You’re Appraised"},
+        {"heading": "Straight and Fair, all year"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Straight"},
+                {"text": "Say it honestly, directly, in the moment. Do not stay quiet and hope it fixes itself."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Fair"},
+                {"text": "Aim it at the problem, the process or the standard. Never at the person."}
+              ]
+            },
+            {
+              "accent": "grey",
+              "content": [
+                {"heading": "Not the standard"},
+                {"text": "Noticing something, saying nothing to the person involved, and telling colleagues instead."}
+              ]
+            }
+          ]
+        },
+        {"callout": "If you see something that is not right, say it to the person first. We cannot improve as a team if people are in the dark."},
+        {"small": "Feedback is expected through the year, not saved for appraisal time. That is the fair thing to do."}
+      ],
+      "notes": "PO22 section 5, Straight and Fair, and section 6.2, Feedback, evidence and escalation."
+    },
+    {
+      "id": "hr27",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 3 of 6 | How You’re Appraised"},
+        {"heading": "When you are asked about a colleague"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "What HR27 asks"},
+                {"text": "For each of the five values: how often do you see it? Most of the time, More often than not, Sometimes or Rarely. With an example for each."},
+                {"text": "Then, in your own words: what they do well and what they could improve."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "How to complete it"},
+                {
+                  "list": [
+                    "Write what you have seen yourself",
+                    "Give an example for each value",
+                    "Be fair and be honest: say what is good as well as what could be better",
+                    "Tick Not seen enough to say when that is true"
+                  ]
+                }
+              ]
+            },
+            {
+              "content": [
+                {"heading": "The test"},
+                {"text": "Have you already said it to them?"},
+                {"text": "If you are writing it on the form, they should have heard it from you first."}
+              ]
+            }
+          ]
+        },
+        {"callout": "Three people who work with you complete HR27 Colleague Performance Review before your appraisal. Any of us can be asked."}
+      ],
+      "notes": "HR27 V2 and PO25 section 6.1."
+    },
+    {
+      "id": "result",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 3 of 6 | How You’re Appraised"},
+        {"heading": "The result"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "On the bar"},
+                {"text": "Every one of these is a yes:"},
+                {
+                  "list": [
+                    "Every job description line scored 3 or 4 by your Line Manager",
+                    "The values are on the bar",
+                    "Your weekly number is at target for the period"
+                  ]
+                },
+                {"text": "Your objectives are set and the year starts again."}
+              ]
+            },
+            {
+              "accent": "grey",
+              "content": [
+                {"heading": "Below the bar"},
+                {"text": "One or more of them is a no."},
+                {"text": "The actions on your appraisal are the plan, with the support needed and a date to review it."}
+              ]
+            }
+          ]
+        },
+        {"callout": "Below the bar is not a personality judgement. It is a clearly stated standard, backed by examples, with support and a fair opportunity to improve."}
+      ],
+      "notes": "HR26 V3 section 9, PO25 section 6.3 and PO22 section 7."
+    },
+    {
+      "id": "below",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 3 of 6 | How You’re Appraised"},
+        {"heading": "If you are below the bar"},
+        {
+          "wordSteps": [
+            {
+              "number": "At your appraisal",
+              "heading": "Actions agreed",
+              "text": "Every line scored under 3 gets an action, an owner and a date."
+            },
+            {
+              "number": "The review date",
+              "heading": "Checked",
+              "text": "Back on the bar: it is closed. Still below: a plan is set."
+            },
+            {
+              "number": "Four to eight weeks",
+              "heading": "Improvement plan",
+              "text": "Up to four goals, the support agreed and the review dates. It is informal. It is not a warning."
+            },
+            {
+              "number": "End of the plan",
+              "heading": "Outcome",
+              "text": "Plan met: it is closed. Plan not met: it goes to the Managing Director."
+            }
+          ]
+        },
+        {"callout": "Your Line Manager does not give a warning and does not dismiss. Both are decided only at a formal hearing under PO06, arranged by the Managing Director."}
+      ],
+      "notes": "SOP-R2E-06 page 2 and PO25 section 9.3. The plan is HR06 Performance Improvement Plan, normally four to eight weeks."
+    },
+    {
+      "id": "speak",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 3 of 6 | How You’re Appraised"},
+        {"heading": "Say it early"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Something is getting in the way"},
+                {"text": "If something in work or life is affecting how you are doing, tell your Line Manager as soon as you know. A problem raised in time is one we solve together."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "You want to talk"},
+                {"text": "You can ask your Line Manager for a one-to-one at any time. You can ask the Managing Director for one too."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "You disagree with the record"},
+                {"text": "Add your own comments before you sign. If you still disagree, the route is PO11 Grievance."}
+              ]
+            }
+          ]
+        },
+        {"callout": "Results, not stories. Tell us early and plainly, while there is still time to help."}
+      ],
+      "notes": "PO22 section 6.1, Results, not stories. PO25 sections 5, 6.3 and 7."
+    },
+    {
+      "id": "career",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 3 of 6 | How You’re Appraised"},
+        {"heading": "Your role and your career"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Happy in your role"},
+                {"text": "Doing your role well, year after year, is valued here. Not everyone wants a bigger role, and that is fine."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Want to build a career? Say so"},
+                {"text": "Tell your Line Manager, and raise it at your appraisal. Kensite is growing, and growth creates new roles."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Then show it"},
+                {"text": "Demonstrate excellence in your job description and the values. Take responsibility and, most importantly, accountability."}
+              ]
+            }
+          ]
+        },
+        {"callout": "Most people who get promoted are already doing some of that job."},
+        {"small": "Training and development needs are dealt with under PO09 Training and Development. Recording a need starts the conversation. It does not guarantee the training."}
+      ],
+      "notes": "Career plans and development: HR26 V3, the employee page and section 6. Training: PO25 section 8."
+    },
+    {
+      "id": "done",
+      "look": "green",
+      "blocks": [
+        {"eyebrow": "Section 3 complete"},
+        {"statement": "No surprises."},
+        {"closing": "Next: your result for this section. Then Section 4, The IMS."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+ "section": 4,
+ "title": "The IMS",
+ "version": 1,
+ "passMark": 10,
+ "questions": [
+  {
+   "question": "What does IMS stand for?",
+   "options": {
+    "A": "Internal Monitoring Service",
+    "B": "Integrated Management System",
+    "C": "Incident Management Standard",
+    "D": "Induction and Mentoring Scheme"
+   },
+   "answer": "B",
+   "slide": "The IMS: the Kensite Way of doing things",
+   "n": 1,
+   "afterSlide": "what"
+  },
+  {
+   "question": "Which is the best description of the IMS?",
+   "options": {
+    "A": "Paperwork kept for the auditor",
+    "B": "The health and safety folder",
+    "C": "The Kensite Way of doing things: how we do everything in the business",
+    "D": "A training course for managers"
+   },
+   "answer": "C",
+   "slide": "The IMS: the Kensite Way of doing things",
+   "n": 2,
+   "afterSlide": "what"
+  },
+  {
+   "question": "You need to know how to do a job and Cora is not working. What do you do?",
+   "options": {
+    "A": "Look in the IMS folder on SharePoint, or ask your Line Manager",
+    "B": "Wait until Cora is back",
+    "C": "Do it the way you did it in your last job",
+    "D": "Skip the job"
+   },
+   "answer": "A",
+   "slide": "Two ways to find anything",
+   "n": 3,
+   "afterSlide": "twoways"
+  },
+  {
+   "question": "Where can you see every current policy on your own account?",
+   "options": {
+    "A": "On the Kensite website",
+    "B": "In your email",
+    "C": "On Breathe",
+    "D": "On the notice board only"
+   },
+   "answer": "C",
+   "slide": "Where everything lives",
+   "n": 4,
+   "afterSlide": "where"
+  },
+  {
+   "question": "What is the difference between a policy and an SOP?",
+   "options": {
+    "A": "A policy is for managers and an SOP is for the yard",
+    "B": "There is no difference",
+    "C": "A policy is optional and an SOP is not",
+    "D": "A policy says what the rule is. An SOP says how to do the job"
+   },
+   "answer": "D",
+   "slide": "What is in the IMS",
+   "n": 5,
+   "afterSlide": "docs"
+  },
+  {
+   "question": "You are following an SOP and realise a step is wrong. What do you do?",
+   "options": {
+    "A": "Ignore the SOP from now on",
+    "B": "Follow it anyway and say nothing",
+    "C": "Change the document yourself",
+    "D": "Say so, to your Line Manager or Cora, so it gets fixed"
+   },
+   "answer": "D",
+   "slide": "SOPs: how to do the job",
+   "n": 6,
+   "afterSlide": "sopwhat"
+  },
+  {
+   "question": "Which is true about the published SOPs?",
+   "options": {
+    "A": "They are guidance, to use if you find them helpful",
+    "B": "They apply to new starters only",
+    "C": "You must work to them. If you are not sure, ask",
+    "D": "You can do it your own way if it is quicker"
+   },
+   "answer": "C",
+   "slide": "You must work to the published SOPs",
+   "n": 7,
+   "afterSlide": "must"
+  },
+  {
+   "question": "You find a printed procedure on a desk. It looks old. What do you do?",
+   "options": {
+    "A": "Use it, a procedure is a procedure",
+    "B": "Open the current version from SharePoint or Breathe",
+    "C": "Photocopy it for the team",
+    "D": "Save it to your computer for next time"
+   },
+   "answer": "B",
+   "slide": "Always work from the current version",
+   "n": 8,
+   "afterSlide": "current"
+  },
+  {
+   "question": "Which is true about toolbox talks?",
+   "options": {
+    "A": "Going to them and signing the register is part of the job",
+    "B": "They are optional",
+    "C": "They are only for new starters",
+    "D": "They are only for the yard team"
+   },
+   "answer": "A",
+   "slide": "Toolbox talks and your training",
+   "n": 9,
+   "afterSlide": "training"
+  },
+  {
+   "question": "What is an environmental aspect?",
+   "options": {
+    "A": "A type of risk assessment",
+    "B": "A way our work can affect the environment, such as waste or fuel",
+    "C": "The weather forecast for the yard",
+    "D": "A customer’s site rules"
+   },
+   "answer": "B",
+   "slide": "Your job and the environment",
+   "n": 10,
+   "afterSlide": "enviro"
+  },
+  {
+   "question": "Ask Cora: after an accident, how soon must CCTV and dashcam footage be saved?",
+   "options": {
+    "A": "Within 48 hours",
+    "B": "Within 7 days",
+    "C": "Within 14 days",
+    "D": "Only if the insurer asks for it"
+   },
+   "answer": "A",
+   "slide": "Not on the slides. From SOP-I2C-01, through Cora",
+   "type": "askCora",
+   "n": 11,
+   "afterSlide": "coratry"
+  },
+  {
+   "question": "Ask Cora: how quickly must a serious accident be phoned through to the Managing Director?",
+   "options": {
+    "A": "By the end of the week",
+    "B": "Within 24 hours",
+    "C": "By the end of the shift",
+    "D": "Within the hour"
+   },
+   "answer": "D",
+   "slide": "Not on the slides. From SOP-I2C-01, through Cora",
+   "type": "askCora",
+   "n": 12,
+   "afterSlide": "coratry"
+  }
+ ],
+ "howAsked": "Each question is shown straight after the slide named in afterSlide. The section result is shown after the last slide."
+}

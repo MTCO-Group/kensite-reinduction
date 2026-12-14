@@ -1,0 +1,377 @@
+{
+  "section": 1,
+  "title": "Where We’ve Been, Where We’re Going",
+  "slides": [
+    {
+      "id": "cover",
+      "look": "green",
+      "blocks": [
+        {"eyebrow": "Re-induction | Section 1 of 6"},
+        {"title": "Where We’ve Been, Where We’re Going"},
+        {"lede": "Same heart. Different engine."},
+        {"footer": "Kensite Services Ltd | Re-induction"}
+      ]
+    },
+    {
+      "id": "how",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
+        {"heading": "Why a re-induction"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "A lot has changed"},
+                {"text": "Three ISO standards. Five values. A new structure. A plan to 2036. How we do things is now written down."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "One bar for everyone"},
+                {"text": "New starters are inducted into The Kensite Way from day one. Everyone already here gets the same."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "How it works"},
+                {"text": "Six sections, at your own pace. Questions as you go, 12 in each section, with 80% to pass. You can retake them."}
+              ]
+            }
+          ]
+        },
+        {"callout": "When all six are passed, you download your re-induction record and email it to your Line Manager and HR. Your scores and your answers in The Kensite Way print on it. Have Teams open. You will use Cora as you go."}
+      ]
+    },
+    {
+      "id": "open",
+      "look": "grey",
+      "blocks": [
+        {"eyebrow": "Where it starts"},
+        {"statement": "Service is our business."},
+        {"closing": "It always has been. Almost 40 years of saying yes, owning the outcome and getting it right for the customer."}
+      ]
+    },
+    {
+      "id": "timeline",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
+        {"heading": "Built on can-do service. Now built to last."},
+        {
+          "steps": [
+            {
+              "number": "1988",
+              "text": "Kensite is established. A reputation built on finding the way to say yes."
+            },
+            {
+              "number": "2019",
+              "text": "The Ainscough family acquires Kensite and starts investing in the fleet."
+            },
+            {"number": "2024", "text": "New leadership, and a decision: raise the standard everywhere."},
+            {"number": "2026", "text": "Three ISO standards. Five values. A new structure. A plan to 2036."}
+          ]
+        },
+        {"callout": "The reputation was earned by the people here and the people before us. Now we make sure it does not depend on luck or heroics."}
+      ]
+    },
+    {
+      "id": "thennow",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
+        {"heading": "Same heart. Different engine."},
+        {
+          "table": {
+            "header": ["Then", "Now"],
+            "rows": [
+              ["How we did things lived in people’s heads", {"bold": "It is written down: The Kensite Way"}],
+              ["A few people carried everything", {"bold": "Every seat owns its numbers"}],
+              ["Problems got talked about", {"bold": "Problems get logged, fixed and closed"}],
+              [
+                "One yard role doing three jobs",
+                {"bold": "Operations, delivery and systems each have an owner"}
+              ]
+            ]
+          }
+        },
+        {"callout": "None of this is a criticism of how we got here. It is what a business does when it grows: stop relying on memory and start relying on a system."}
+      ]
+    },
+    {
+      "id": "numbers",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
+        {"heading": "You built this. This year."},
+        {
+          "cards": [
+            {
+              "content": [
+                {"stat": "3"},
+                {"heading": "ISO standards"},
+                {"text": "9001, 14001 and now 45001, won in November 2026."}
+              ]
+            },
+            {
+              "content": [
+                {"stat": "64"},
+                {"heading": "Procedures"},
+                {"text": "One way of working, written down in The Kensite Way."}
+              ]
+            },
+            {
+              "content": [
+                {"stat": "112"},
+                {"heading": "Toolbox talks"},
+                {"text": "Safety owned by the people doing the work."}
+              ]
+            },
+            {
+              "content": [{"stat": "5"}, {"heading": "Values"}, {"text": "The bar for everyone who works here."}]
+            }
+          ]
+        },
+        {"callout": "Quality, environment, and health and safety: all three. Most businesses our size never get there."}
+      ]
+    },
+    {
+      "id": "mission",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
+        {"heading": "Our mission: managed temporary workspaces"},
+        {"text": "Complete site solutions, anchored by our fleet, delivered when the customer needs it."},
+        {
+          "cards": [
+            {"content": [{"heading": "Say yes"}, {"text": "Find the way."}]},
+            {"content": [{"heading": "Own the outcome"}, {"text": "No blame, no waiting."}]},
+            {"content": [{"heading": "Finish properly"}, {"text": "Right First Time."}]},
+            {"content": [{"heading": "The Kensite Standard"}, {"text": "Every single time."}]}
+          ]
+        },
+        {"callout": "The four boxes are what the mission asks of our people. They are the values in action."}
+      ]
+    },
+    {
+      "id": "vision",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
+        {"heading": "Where we are going: £50m by 2036"},
+        {"text": "Atherton plus a network of depots, every one delivered to the Kensite Standard. The only call a site or project manager needs to make. One partner. One invoice. Everything sorted."},
+        {
+          "cards": [
+            {"content": [{"stat": "£6.2m"}, {"text": "This year’s target"}]},
+            {"content": [{"stat": "£12m"}, {"text": "By June 2029"}]},
+            {"content": [{"stat": "£50m"}, {"text": "By 2036"}]}
+          ]
+        },
+        {"callout": "We grow through new depots and acquisitions, without losing the personal, can-do service that built our reputation. That is why the values come first."}
+      ]
+    },
+    {
+      "id": "why",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
+        {"heading": "Our customers care about their teams. So we care about welfare."},
+        {"tagline": "From order to delivery in days, not weeks."},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Why it matters to them"},
+                {"text": "A site cannot start without us. When we are right first time, their people are warm, dry and working on day one."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Why it matters to you"},
+                {"text": "Every new depot needs people who already live the Kensite Standard. Growth creates seats, and we want to fill them from inside."}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seats",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
+        {"heading": "Right people. Right seats."},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Operations Manager"},
+                {"text": "Paul owns the yard and the depot, inside the gates: the yard team through our foremen, health and safety, premises, the yard layout, and a production plan so units are ready when promised."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Contract Delivery Lead"},
+                {"text": "Chris owns the delivery from survey to signed handover: site surveys, installs, visits to our key accounts, and checking units on site before they come back."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "AI and Customer Experience Lead"},
+                {"text": "Nathan builds the AI tools that take admin off your desk, and gets out to customers to learn what they need. He works across the whole group."}
+              ]
+            }
+          ]
+        },
+        {"callout": "The yard becomes a production centre. Units leave to the Kensite Standard, on time, with everything on them."}
+      ]
+    },
+    {
+      "id": "ai",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
+        {"heading": "AI takes the admin. You take the customer."},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "What AI is taking off your desk"},
+                {
+                  "list": [
+                    "Checking the PO against the contract",
+                    "Building the order confirmation",
+                    "Finding and sending copy invoices",
+                    "Chasing what is still open"
+                  ]
+                }
+              ]
+            },
+            {
+              "content": [
+                {"heading": "What only you can do"},
+                {
+                  "list": [
+                    "Pick up the phone and build the relationship",
+                    "Get out to site and see the job",
+                    "Know your accounts better than anyone",
+                    "Solve the problem in front of you"
+                  ]
+                }
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Already built"},
+                {
+                  "list": [
+                    "Site Builder: customers plan their site layout and get a price",
+                    "Ken: ask him about a hire or a delivery and he looks it up",
+                    "Cora: tell her a problem or an idea and she chases the fix"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {"callout": "The rule for every AI project: it makes the customer’s experience better or it makes us more efficient. If it does neither, we do not do it."}
+      ]
+    },
+    {
+      "id": "compound",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
+        {"heading": "1% a day is not small"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"big": "37×"},
+                {"text": "Get 1% better every day for a year and you are not 365% better. You are about 37 times better. That is what small improvements, from every seat, add up to."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "How we make it easy"},
+                {"text": "You spot it. You tell Cora on Teams. Cora asks why. Cora chases it to done, with an owner, a date and a verified fix."},
+                {"text": "No blame. No forms. Just tell Cora."}
+              ]
+            }
+          ]
+        },
+        {"callout": "Standing still is going backwards in this industry."}
+      ]
+    },
+    {
+      "id": "mtco",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
+        {"heading": "Part of something bigger: MTCO Group"},
+        {"text": "MTCO Group buys and builds good service businesses, and raises the standard in every one."},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Kensite"},
+                {"text": "Portable workspace and welfare. The engine of the group, and where the standard is set."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "AES"},
+                {"text": "Ainscough Environmental Services and Haulage. In-group transport and servicing behind every hire."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Next"},
+                {"text": "Businesses still to join. They will run on the same five values and the same way of working."}
+              ]
+            }
+          ]
+        },
+        {"callout": "Shared across the group: Finance, AI and Systems, Health and Safety, HR and Marketing. Because transport and servicing sit in the group, we control the standard and who gets prioritised."}
+      ]
+    },
+    {
+      "id": "asks",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
+        {"heading": "Three things asked of everyone"},
+        {
+          "steps": [
+            {
+              "number": "1",
+              "heading": "Live the five values",
+              "text": "The Kensite Way is the bar, for the Managing Director as much as for you."
+            },
+            {
+              "number": "2",
+              "heading": "Tell Cora one thing",
+              "text": "One problem, one near miss or one better way. This week."
+            },
+            {
+              "number": "3",
+              "heading": "Own your numbers",
+              "text": "Every seat has a handful of numbers. Know yours and move them."
+            }
+          ]
+        },
+        {"callout": "The Managing Director’s door is open to anyone with a problem and a view on the fix."}
+      ]
+    },
+    {
+      "id": "next",
+      "look": "grey",
+      "blocks": [
+        {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
+        {"heading": "That is section 1"},
+        {"next": "Next: your result for this section. 80% to pass."},
+        {"next": "Then section 2: The Kensite Way."}
+      ]
+    }
+  ]
+}

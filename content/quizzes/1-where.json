@@ -1,0 +1,165 @@
+{
+ "section": 1,
+ "title": "Where We’ve Been, Where We’re Going",
+ "version": 1,
+ "passMark": 10,
+ "questions": [
+  {
+   "question": "When was Kensite established?",
+   "options": {
+    "A": "1978",
+    "B": "1988",
+    "C": "2019",
+    "D": "2024"
+   },
+   "answer": "B",
+   "slide": "Built on can-do service. Now built to last.",
+   "n": 1,
+   "afterSlide": "timeline"
+  },
+  {
+   "question": "What happened in 2019?",
+   "options": {
+    "A": "Kensite won its first ISO standard",
+    "B": "Kensite opened its second depot",
+    "C": "The Ainscough family acquired Kensite",
+    "D": "The five values were introduced"
+   },
+   "answer": "C",
+   "slide": "Built on can-do service. Now built to last.",
+   "n": 2,
+   "afterSlide": "timeline"
+  },
+  {
+   "question": "How we did things used to live in people’s heads. Where is it now?",
+   "options": {
+    "A": "With each Line Manager",
+    "B": "In the Managing Director’s notebook",
+    "C": "Nowhere, it changes each week",
+    "D": "Written down in The Kensite Way"
+   },
+   "answer": "D",
+   "slide": "Same heart. Different engine.",
+   "n": 3,
+   "afterSlide": "thennow"
+  },
+  {
+   "question": "Kensite holds three ISO standards. Which was won in November 2026?",
+   "options": {
+    "A": "ISO 45001",
+    "B": "ISO 9001",
+    "C": "ISO 14001",
+    "D": "ISO 27001"
+   },
+   "answer": "A",
+   "slide": "You built this. This year.",
+   "n": 4,
+   "afterSlide": "numbers"
+  },
+  {
+   "question": "What is Kensite’s vision for 2036?",
+   "options": {
+    "A": "To be a £12m business",
+    "B": "To have one depot in Atherton",
+    "C": "To be the cheapest hire company in the UK",
+    "D": "To be a £50m business with a network of depots"
+   },
+   "answer": "D",
+   "slide": "Where we are going: £50m by 2036",
+   "n": 5,
+   "afterSlide": "vision"
+  },
+  {
+   "question": "What is the target for June 2029?",
+   "options": {
+    "A": "£6.2m",
+    "B": "£12m",
+    "C": "£25m",
+    "D": "£50m"
+   },
+   "answer": "B",
+   "slide": "Where we are going: £50m by 2036",
+   "n": 6,
+   "afterSlide": "vision"
+  },
+  {
+   "question": "Why does growth matter to the people who work here?",
+   "options": {
+    "A": "It does not, it only matters to the owners",
+    "B": "It means longer hours for everyone",
+    "C": "It creates seats, and we want to fill them from inside",
+    "D": "It means fewer customers to look after"
+   },
+   "answer": "C",
+   "slide": "Our customers care about their teams. So we care about welfare.",
+   "n": 7,
+   "afterSlide": "why"
+  },
+  {
+   "question": "Who owns the yard and the depot, inside the gates?",
+   "options": {
+    "A": "The Operations Manager",
+    "B": "The Contract Delivery Lead",
+    "C": "The hire desk",
+    "D": "The Finance Manager"
+   },
+   "answer": "A",
+   "slide": "Right people. Right seats.",
+   "n": 8,
+   "afterSlide": "seats"
+  },
+  {
+   "question": "Which seat owns the delivery from site survey to signed handover?",
+   "options": {
+    "A": "The Operations Manager",
+    "B": "The Contract Delivery Lead",
+    "C": "The AI and Customer Experience Lead",
+    "D": "HR Admin"
+   },
+   "answer": "B",
+   "slide": "Right people. Right seats.",
+   "n": 9,
+   "afterSlide": "seats"
+  },
+  {
+   "question": "What is the rule for every AI project at Kensite?",
+   "options": {
+    "A": "It must replace a member of staff",
+    "B": "It must be finished within a week",
+    "C": "It must be approved by the customer",
+    "D": "It makes the customer’s experience better or it makes us more efficient"
+   },
+   "answer": "D",
+   "slide": "AI takes the admin. You take the customer.",
+   "n": 10,
+   "afterSlide": "ai"
+  },
+  {
+   "question": "What does AES do for Kensite?",
+   "options": {
+    "A": "Payroll and pensions",
+    "B": "Health and safety advice",
+    "C": "In-group transport and servicing",
+    "D": "Marketing and the website"
+   },
+   "answer": "C",
+   "slide": "Part of something bigger: MTCO Group",
+   "n": 11,
+   "afterSlide": "mtco"
+  },
+  {
+   "question": "Which of these is one of the three things asked of everyone?",
+   "options": {
+    "A": "Tell Cora one thing this week",
+    "B": "Work every Saturday",
+    "C": "Learn every SOP by heart",
+    "D": "Keep problems to yourself"
+   },
+   "answer": "A",
+   "slide": "Three things asked of everyone",
+   "n": 12,
+   "afterSlide": "asks"
+  }
+ ],
+ "howAsked": "Each question is shown straight after the slide named in afterSlide. The section result is shown after the last slide."
+}

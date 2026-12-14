@@ -1,0 +1,90 @@
+{
+ "title": "Working with Cora",
+ "version": 1,
+ "notice": "These are done live, in Teams, with Cora. They are not scored. What you type here prints on your re-induction record.",
+ "ifCoraIsDown": "If Cora is not working, press Cora is not working, tell your Line Manager and carry on. Your record will show it.",
+ "tasks": [
+  {
+   "id": "log",
+   "section": "2-kensite-way",
+   "showAfter": "cora",
+   "type": "log",
+   "heading": "Log one with Cora now",
+   "intro": "Think of one real thing from the last month: something that went wrong, nearly went wrong, or could be done a better way. Not a test entry.",
+   "steps": [
+    "Open Teams and find Cora.",
+    "Tell her what you have seen, in your own words: what happened, where, and what it cost in time, money or to the customer.",
+    "Answer her questions. She will ask why it happened.",
+    "Stay with her until she confirms it is in the 1% Better Log."
+   ],
+   "example": "Example: “Two units went out this week without the PO number on the delivery note. Both invoices were queried.”",
+   "help": "Describe the problem, not the person.",
+   "answer": {
+    "label": "What did you log? One line.",
+    "type": "text",
+    "max": 200
+   },
+   "confirm": "Cora has confirmed it is logged."
+  },
+  {
+   "id": "appraisal",
+   "section": "3-appraised",
+   "showAfter": "forms",
+   "type": "ask",
+   "heading": "Ask Cora",
+   "say": "How does my appraisal work, and which forms do I fill in?",
+   "then": "Open the document she points you to.",
+   "answer": {
+    "label": "Which document did Cora point you to?",
+    "type": "text",
+    "max": 200
+   },
+   "confirm": "I asked Cora and opened the document."
+  },
+  {
+   "id": "expenses",
+   "section": "4-ims",
+   "showAfter": "pol2",
+   "type": "ask",
+   "heading": "Ask Cora",
+   "say": "How do I submit expenses?",
+   "then": "Open the policy or form she points you to.",
+   "answer": {
+    "label": "What did Cora tell you to do? One line.",
+    "type": "text",
+    "max": 200
+   },
+   "confirm": "I asked Cora and opened the document."
+  },
+  {
+   "id": "nearmiss",
+   "section": "5-safety",
+   "showAfter": "report",
+   "type": "ask",
+   "heading": "Ask Cora",
+   "say": "How do I report a near miss?",
+   "then": "Open the document she points you to.",
+   "answer": {
+    "label": "What did Cora tell you to do? One line.",
+    "type": "text",
+    "max": 200
+   },
+   "confirm": "I asked Cora and opened the document."
+  },
+  {
+   "id": "absence",
+   "section": "6-house-rules",
+   "showAfter": "absence",
+   "type": "ask",
+   "heading": "Ask Cora",
+   "say": "I am going to be off sick tomorrow. What do I need to do?",
+   "then": "Open the policy she points you to.",
+   "answer": {
+    "label": "What did Cora tell you to do? One line.",
+    "type": "text",
+    "max": 200
+   },
+   "confirm": "I asked Cora and opened the policy."
+  }
+ ]
+}

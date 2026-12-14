@@ -1,0 +1,24 @@
+{
+  "title": "Read and acknowledge",
+  "version": 1,
+  "items": [
+    {
+      "id": "po22",
+      "section": "2-kensite-way",
+      "showAfter": "standards",
+      "document": "PO22 The Kensite Way",
+      "heading": "Read PO22 The Kensite Way",
+      "intro": "The slide you have just seen is a summary. Open PO22 and read it in full before you go on.",
+      "where": [
+        "On your Breathe account.",
+        "In the IMS on SharePoint: 01 The Kensite Way - Our IMS, folder 05. Kensite Policies.",
+        "Or ask Cora to point you to it."
+      ],
+      "say": "Where do I find PO22, The Kensite Way?",
+      "breatheLink": "",
+      "imsLink": "",
+      "confirm": "I have read PO22 The Kensite Way and I understand it.",
+      "record": "Read and understood"
+    }
+  ]
+}

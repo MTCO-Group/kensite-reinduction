@@ -1,0 +1,165 @@
+{
+ "section": 2,
+ "title": "The Kensite Way",
+ "version": 1,
+ "passMark": 10,
+ "questions": [
+  {
+   "question": "You are helping load a delivery and notice the order shows a furniture pack that is not on the vehicle. You did not pick the order. What do you do?",
+   "options": {
+    "A": "Say nothing. Someone else picked it.",
+    "B": "Mention it to a colleague at break.",
+    "C": "Stop, get it sorted before the vehicle leaves, and tell whoever needs to know.",
+    "D": "Let it go and wait to see if the customer rings."
+   },
+   "answer": "C",
+   "slide": "Above the Line",
+   "n": 1,
+   "afterSlide": "atl"
+  },
+  {
+   "question": "You hit a snag on a job your manager gave you. Which message is Above the Line?",
+   "options": {
+    "A": "“I’ve hit X, what do you want me to do?”",
+    "B": "“I’ve hit X, so I’ve done Y, unless you tell me otherwise.”",
+    "C": "“No one told me about X.”",
+    "D": "No message. You wait to be asked."
+   },
+   "answer": "B",
+   "slide": "Above the Line",
+   "n": 2,
+   "afterSlide": "atl"
+  },
+  {
+   "question": "A customer asks for a Saturday delivery, which we do not normally offer. What is the Can Do answer?",
+   "options": {
+    "A": "“We don’t do Saturdays.”",
+    "B": "“Yes”, without checking, and hope transport can manage.",
+    "C": "“I’ll have to ask. Ring back next week.”",
+    "D": "Check what it would take, then: “No problem, here is the price.” The customer makes the call."
+   },
+   "answer": "D",
+   "slide": "Can Do",
+   "n": 3,
+   "afterSlide": "cando"
+  },
+  {
+   "question": "A customer is being difficult on the phone about a delivery time. What do you do?",
+   "options": {
+    "A": "Match their tone so they know where they stand.",
+    "B": "Promise a time you know we cannot hit, so the call ends.",
+    "C": "Stay polite and helpful, be honest about what we can do, and follow it through.",
+    "D": "Transfer them to someone else without explaining."
+   },
+   "answer": "C",
+   "slide": "Good to Deal With",
+   "n": 4,
+   "afterSlide": "gtdw"
+  },
+  {
+   "question": "A new starter on your team looks unsure and is falling behind in their first week. What do you do?",
+   "options": {
+    "A": "Leave them to it. Everyone learns the hard way.",
+    "B": "Tell the others they are slow.",
+    "C": "Wait for their manager to notice.",
+    "D": "Check in, show them how, and make them feel part of the team."
+   },
+   "answer": "D",
+   "slide": "Good to Deal With",
+   "n": 5,
+   "afterSlide": "gtdw"
+  },
+  {
+   "question": "Your manager asks if a job will be done by Friday. You do not think it will be. What do you say?",
+   "options": {
+    "A": "“I’ll try.”",
+    "B": "“I’m not sure, but it might be.”",
+    "C": "“No problem.”",
+    "D": "“No, not by Friday. I can have it done by Tuesday.”"
+   },
+   "answer": "D",
+   "slide": "Good to deal with means being clear",
+   "n": 6,
+   "afterSlide": "clear"
+  },
+  {
+   "question": "What is the full test for whether a hire job is finished?",
+   "options": {
+    "A": "Delivered, confirmed, on the contract and billed.",
+    "B": "Delivered and signed for.",
+    "C": "Loaded and gone from the yard.",
+    "D": "Delivered, with the paperwork to be tidied up later."
+   },
+   "answer": "A",
+   "slide": "Finished Properly, at Pace",
+   "n": 7,
+   "afterSlide": "fpap"
+  },
+  {
+   "question": "You have prepared a unit and spot a defect just as the vehicle arrives to collect it. What do you do?",
+   "options": {
+    "A": "“It’ll do.” Send it.",
+    "B": "Flag it before it goes and help fix it, so it leaves to the Kensite Standard.",
+    "C": "Send it and deal with it if the customer complains.",
+    "D": "Spend the rest of the day perfecting every detail of that one unit while the others wait."
+   },
+   "answer": "B",
+   "slide": "Finished Properly, at Pace",
+   "n": 8,
+   "afterSlide": "fpap"
+  },
+  {
+   "question": "The same problem causes rework in your area every week. What do you do?",
+   "options": {
+    "A": "Complain about it with colleagues.",
+    "B": "Quietly work around it.",
+    "C": "Tell Cora, with a suggestion, and follow it through.",
+    "D": "Assume management already knows."
+   },
+   "answer": "C",
+   "slide": "1% Better Every Day",
+   "n": 9,
+   "afterSlide": "onepct"
+  },
+  {
+   "question": "What is the difference between raising a problem and moaning?",
+   "options": {
+    "A": "There is none.",
+    "B": "Raising a problem means bringing it to the right person with a view to getting it fixed.",
+    "C": "Moaning is fine as long as it is true.",
+    "D": "Raising problems is for managers only."
+   },
+   "answer": "B",
+   "slide": "1% Better Every Day",
+   "n": 10,
+   "afterSlide": "onepct"
+  },
+  {
+   "question": "A colleague is walking through the yard without the PPE they need. What do you do?",
+   "options": {
+    "A": "Walk past. It is not your business.",
+    "B": "Mention it to a manager later in the day.",
+    "C": "Tell other colleagues about it.",
+    "D": "Tell them calmly and directly, there and then. If they refuse or repeat it, escalate it."
+   },
+   "answer": "D",
+   "slide": "Straight and Fair",
+   "n": 11,
+   "afterSlide": "straight"
+  },
+  {
+   "question": "A supplier offers you a gift worth about £60. What do you do?",
+   "options": {
+    "A": "Accept it and say nothing.",
+    "B": "Disclose it to the Managing Director.",
+    "C": "Accept it if it is Christmas.",
+    "D": "Ask them to send it to your home address."
+   },
+   "answer": "B",
+   "slide": "The minimum, every day",
+   "n": 12,
+   "afterSlide": "standards"
+  }
+ ],
+ "howAsked": "Each question is shown straight after the slide named in afterSlide. The section result is shown after the last slide."
+}

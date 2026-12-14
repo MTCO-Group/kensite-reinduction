@@ -1,0 +1,537 @@
+{
+  "section": 5,
+  "title": "Safety Essentials",
+  "slides": [
+    {
+      "id": "cover",
+      "look": "green",
+      "blocks": [
+        {"eyebrow": "Re-induction | Section 5 of 6"},
+        {"title": "Safety Essentials"},
+        {"lede": "Everyone goes home safe. Every day."},
+        {"footer": "Kensite Services Ltd | Re-induction"}
+      ]
+    },
+    {
+      "id": "nonneg",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 5 of 6 | Safety Essentials"},
+        {"heading": "Safety is not negotiable"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "What Kensite does"},
+                {"text": "Provides safe and healthy work, removes hazards, follows the law, involves its people and keeps improving. That is our health and safety policy, PO18."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "What you do"},
+                {"text": "Follow the rules for your job, wear the right PPE, and call out unsafe behaviour, even when it is inconvenient or unpopular."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Your right"},
+                {"text": "You can stop any work you think is unsafe. You do not need permission, and nobody is penalised for it."}
+              ]
+            }
+          ]
+        },
+        {"callout": "Kensite is a safety critical workplace. Safety is never traded for speed or for a customer request."}
+      ]
+    },
+    {
+      "id": "hazards",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 5 of 6 | Safety Essentials"},
+        {"heading": "Our six biggest hazards"},
+        {
+          "grid": [
+            {
+              "content": [
+                {"heading": "Lifting and forklifts"},
+                {"text": "Trained and authorised operators only. A lift plan for every HIAB lift. Seatbelt on in the forklift."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Vehicles and people"},
+                {"text": "Never walk across the yard. Go out through the turnstile and along the road. Stay out of loading and stacking areas."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Work at height"},
+                {"text": "Work from the ground where you can. Roof work only under a permit, and never alone."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Spray, paint and dust"},
+                {"text": "Follow the COSHH assessment. Extraction on, and the right mask worn and face-fit tested."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Effluent"},
+                {"text": "Gloves and eye protection on. Cover cuts first. Wash your hands after."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Hot works and electrics"},
+                {"text": "Hot work only under a permit. Electrical work by qualified electricians only."}
+              ]
+            }
+          ]
+        },
+        {"callout": "Your risk assessment has the detail for your own job. If you have not seen it, ask today."}
+      ]
+    },
+    {
+      "id": "controls",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 5 of 6 | Safety Essentials"},
+        {"heading": "Controls only work if they are used"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Before you start"},
+                {
+                  "list": [
+                    "Read the risk assessment for the job",
+                    "Do the pre-use check on your kit or vehicle",
+                    "Only use equipment you are trained and authorised to use"
+                  ]
+                }
+              ]
+            },
+            {
+              "content": [
+                {"heading": "While you work"},
+                {
+                  "list": [
+                    "Wear the PPE issued for your role",
+                    "Bump hat on in the yard, at all times",
+                    "Never walk across the yard: use the turnstile and the road"
+                  ]
+                }
+              ]
+            },
+            {
+              "content": [
+                {"heading": "If something is wrong"},
+                {
+                  "list": [
+                    "A guard is missing or a control is not working: stop",
+                    "Report defects straight away",
+                    "Never work around a control to save time"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {"callout": "A certificate is not the same as being authorised. Your Line Manager confirms what you are approved to operate."}
+      ]
+    },
+    {
+      "id": "yard",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 5 of 6 | Safety Essentials"},
+        {"heading": "In the yard, on site and on the road"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "In our yard"},
+                {
+                  "list": [
+                    "Get to know the yard layout. Your Line Manager walks you round it today, and knowing it is down to you",
+                    "Pedestrians go out through the turnstile and down the road to the other end of the yard",
+                    "Never walk across the yard",
+                    "Bump hat on, at all times",
+                    "Stay out of loading and stacking areas"
+                  ]
+                }
+              ]
+            },
+            {
+              "content": [
+                {"heading": "On a customer site"},
+                {
+                  "list": [
+                    "Sign in, and do the site’s own induction",
+                    "Their site, their rules: follow them, and wear the PPE they require",
+                    "Our standards go with you",
+                    "An accident on site: tell the site supervisor and the Transport Manager"
+                  ]
+                }
+              ]
+            },
+            {
+              "content": [
+                {"heading": "On the road"},
+                {
+                  "list": [
+                    "Do the vehicle checks before you set off",
+                    "Report every defect",
+                    "Any collision or damage: phone the Transport Manager straight away",
+                    "Do not admit liability or agree anything at the scene"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {"callout": "The risk assessment for your job covers each of these. If you have not seen yours, ask today."}
+      ]
+    },
+    {
+      "id": "four",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 5 of 6 | Safety Essentials"},
+        {"heading": "When something is wrong: the Kensite Four"},
+        {
+          "steps": [
+            {
+              "number": "STOP",
+              "heading": "Stop the job",
+              "text": "You do not need permission to stop work you think is unsafe."
+            },
+            {
+              "number": "SAFE",
+              "heading": "Make it safe",
+              "text": "If you can do it without risk: isolate it, barrier it off, move people away."
+            },
+            {
+              "number": "TELL",
+              "heading": "Tell your Line Manager",
+              "text": "Straight away. Serious events are phoned, not emailed."
+            },
+            {
+              "number": "LOG",
+              "heading": "Log it",
+              "text": "Scan the QR code. It takes under a minute. Accidents go on form HS10 the same day."
+            }
+          ]
+        },
+        {"callout": "STOP. SAFE. TELL. LOG. For every near miss, hazard, accident or spill."},
+        {"small": "A near miss is a free lesson. Every report is a hazard found before it hurt someone."}
+      ]
+    },
+    {
+      "id": "routes",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 5 of 6 | Safety Essentials"},
+        {"heading": "Who to tell, and how"},
+        {
+          "table": {
+            "header": ["What you have seen", "First route", "How"],
+            "rows": [
+              [
+                {"bold": "Near miss, hazard or unsafe condition"},
+                "The QR code",
+                "Scan it with your phone or tablet. Under a minute."
+              ],
+              [
+                {"bold": "An improvement or a better way"},
+                "Cora",
+                "Message her on Teams. It goes on the 1% Better Log."
+              ],
+              [
+                {"bold": "An accident or injury"},
+                "Your Line Manager, straight away",
+                "In person or by phone. Then form HS10 the same day."
+              ],
+              [
+                {"bold": "Anything at all, at any time"},
+                "Your Line Manager",
+                "You can report anything to your Line Manager."
+              ],
+              [
+                {"bold": "Something you want to take higher"},
+                "The Managing Director",
+                "The MD has an open door. Use it."
+              ]
+            ]
+          }
+        },
+        {"callout": "Whichever route you use, it is recorded and followed up. Nobody is penalised for reporting."},
+        {"small": "The procedures: SOP-I2C-02 Near Miss Reporting and SOP-I2C-01 Accident and Incident Reporting, in the IMS folder 02. IMS Processes."}
+      ]
+    },
+    {
+      "id": "report",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 5 of 6 | Safety Essentials"},
+        {"heading": "Reporting: scan the QR code"},
+        {"tagline": "You do not need to be sure. If you are wondering whether to report it, report it."},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "What to report"},
+                {
+                  "list": [
+                    "A near miss: something that could have hurt someone",
+                    "A hazard or an unsafe condition",
+                    "Damaged or defective kit",
+                    "Anything that does not look right"
+                  ]
+                }
+              ]
+            },
+            {
+              "content": [
+                {"heading": "How"},
+                {
+                  "list": [
+                    "Scan the health and safety QR code with your phone camera",
+                    "Fill in the short form. It takes under a minute",
+                    "No phone to hand? Tell your Line Manager and they log it"
+                  ]
+                }
+              ]
+            },
+            {
+              "content": [
+                {"heading": "What happens next"},
+                {
+                  "list": [
+                    "It goes straight onto the log",
+                    "It gets an owner and a fix",
+                    "Actions and lessons go on the H&S notice board and to the H&S Committee"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {"callout": "Your target this week: log one near miss or hazard you have noticed, using the QR code. If you do not know where the codes are, ask today."}
+      ]
+    },
+    {
+      "id": "accident",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 5 of 6 | Safety Essentials"},
+        {"heading": "If there is an accident"},
+        {
+          "steps": [
+            {
+              "number": "1",
+              "heading": "Make it safe",
+              "text": "Look after the person. Get a first aider. Call 999 if it is needed."
+            },
+            {
+              "number": "2",
+              "heading": "Tell your Line Manager",
+              "text": "Straight away, and always before the end of the shift. On a customer site, tell the site supervisor too."
+            },
+            {
+              "number": "3",
+              "heading": "Leave the scene",
+              "text": "Do not move anything unless it is unsafe. It will be photographed first."
+            },
+            {
+              "number": "4",
+              "heading": "Form HS10",
+              "text": "Completed the same day with your Line Manager, however minor the injury."
+            }
+          ]
+        },
+        {"callout": "Every injury is recorded, however small. No one is disciplined for honest reporting. We look for the gap in the system, not someone to blame."},
+        {"small": "The full procedure is SOP-I2C-01 Accident and Incident Reporting and Investigation, in the IMS folder 02. IMS Processes. Or ask Cora."}
+      ]
+    },
+    {
+      "id": "emerg",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 5 of 6 | Safety Essentials"},
+        {"heading": "Fire and spills"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Fire"},
+                {"text": "Raise the alarm, leave by the nearest exit and go to the assembly point. Do not go back for anything. Your Line Manager shows you the call points, exits and assembly point today."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Spill"},
+                {"text": "People to safety first. If it is safe, stop the source and keep it out of the drains with the spill kit. Tell your Line Manager straight away."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Where the procedures are"},
+                {
+                  "list": [
+                    "Fire: SOP-I2C-03 Fire Evacuation Procedure",
+                    "Spills: SOP-GOV-17 Environmental Incident Response",
+                    "Both in the IMS folder 02. IMS Processes",
+                    "Or ask Cora on Teams"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {"callout": "People first, always. Never put yourself at risk to save equipment, stock or a vehicle."}
+      ]
+    },
+    {
+      "id": "stories",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 5 of 6 | Safety Essentials"},
+        {"heading": "Two from our own yard"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "The bump hat"},
+                {"text": "Bump hats were made a must in the yard. The very next day an operative took a blow to the head. The hat took the impact and he was not hurt. It was reported as a near miss so everyone could learn from it."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "The seatbelt"},
+                {"text": "On a yard walk a forklift was found with the seatbelt clipped in behind the driver. It was logged that day. Within days every forklift operator had a new toolbox talk."}
+              ]
+            }
+          ]
+        },
+        {"callout": "The control worked because it was worn. The problem was fixed because it was logged. That is the system doing its job."}
+      ]
+    },
+    {
+      "id": "committee",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 5 of 6 | Safety Essentials"},
+        {"heading": "You are invited: the H&S Committee"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "What it is"},
+                {"text": "The H&S Committee is where the team raises safety issues and agrees what gets fixed. It is led by the people doing the work."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Your invitation"},
+                {"text": "Every member of staff has a standing invitation. You do not need to be asked, and you do not need to be a member. Come along."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Where to find it"},
+                {
+                  "list": [
+                    "The agenda is posted in the yard canteen before each meeting",
+                    "Agendas and minutes are in the IMS folder: 10. Health and Safety, Health and Safety Committee",
+                    "Actions go on the actions log and are followed up"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {"callout": "All workers welcome. If you have seen something that needs fixing, this is one of the places to say so."}
+      ]
+    },
+    {
+      "id": "fit",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 5 of 6 | Safety Essentials"},
+        {"heading": "Your health at work"},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "You confirm it every year"},
+                {"text": "The Annual Employee Check-in (HR29) asks about your fitness to work. This is a safety critical workplace."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Keep us updated"},
+                {"text": "Tell your Line Manager if anything material changes: a new condition, or medication that could affect your role."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "Ask for adjustments"},
+                {"text": "If you need something changed to do your job safely and well, ask. You will never be penalised for asking."}
+              ]
+            }
+          ]
+        },
+        {
+          "cards": [
+            {
+              "content": [{"heading": "Alcohol and drugs"}, {"text": "Never under the influence at work. See PO01."}]
+            },
+            {
+              "content": [
+                {"heading": "Health surveillance"},
+                {"text": "Some yard roles have regular health checks. Your Line Manager books them."}
+              ]
+            },
+            {
+              "content": [{"heading": "Stress"}, {"text": "If work is affecting your health, say so early. See PO19."}]
+            }
+          ]
+        },
+        {"callout": "If you are not fit to do your job safely today, say so before you start."}
+      ]
+    },
+    {
+      "id": "inperson",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 5 of 6 | Safety Essentials"},
+        {"heading": "Do you know all of these?"},
+        {
+          "table": {
+            "header": ["Where you work", "What you should know"],
+            "rows": [
+              [{"bold": "Fire"}, "Call points, alarm, escape routes and the assembly point"],
+              [{"bold": "First aid"}, "Who the first aiders are and where the kit is"],
+              [{"bold": "Your work area"}, "The hazards, walkways and controls where you work"],
+              [{"bold": "Your role"}, "Safe systems of work, risk assessments, COSHH and manual handling"],
+              [{"bold": "Your kit"}, "Your PPE, and when and where to wear it"]
+            ]
+          }
+        },
+        {"callout": "If there is one you are not sure of, ask your Line Manager to show you today."}
+      ]
+    },
+    {
+      "id": "next",
+      "look": "grey",
+      "blocks": [
+        {"eyebrow": "Section 5 of 6 | Safety Essentials"},
+        {"heading": "That is section 5"},
+        {"next": "Next: your result for this section. 80% to pass."},
+        {"next": "Then section 6: House Rules."}
+      ]
+    }
+  ]
+}

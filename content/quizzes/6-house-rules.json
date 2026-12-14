@@ -1,0 +1,171 @@
+{
+ "section": 6,
+ "title": "House Rules",
+ "version": 1,
+ "passMark": 10,
+ "questions": [
+  {
+   "question": "Kensite says “we treat you as an adult”. What does that mean?",
+   "options": {
+    "A": "There are no rules",
+    "B": "Your Line Manager will remind you of everything",
+    "C": "We trust you to manage yourself: on time, fit for work, records up to date",
+    "D": "You can set your own hours"
+   },
+   "answer": "C",
+   "slide": "We treat you as an adult",
+   "n": 1,
+   "afterSlide": "adults"
+  },
+  {
+   "question": "You are hourly paid. How are your hours counted?",
+   "options": {
+    "A": "By clocking in and out at the gate turnstile, every time",
+    "B": "Your Line Manager writes them down",
+    "C": "You fill in a timesheet at the end of the month",
+    "D": "They are assumed from your contract"
+   },
+   "answer": "A",
+   "slide": "Your time",
+   "n": 2,
+   "afterSlide": "time"
+  },
+  {
+   "question": "You are asked to stay late to finish a job. What needs to happen for it to count as overtime?",
+   "options": {
+    "A": "Nothing, extra time is always paid",
+    "B": "It must be authorised in advance by the Operations Manager",
+    "C": "You tell payroll afterwards",
+    "D": "A colleague confirms it"
+   },
+   "answer": "B",
+   "slide": "Your time",
+   "n": 3,
+   "afterSlide": "time"
+  },
+  {
+   "question": "You have finished your work and have nothing to do. What is the right thing to do?",
+   "options": {
+    "A": "Look busy",
+    "B": "Go home early",
+    "C": "Catch up on personal messages",
+    "D": "Say so, and help where it is needed"
+   },
+   "answer": "D",
+   "slide": "Your time",
+   "n": 4,
+   "afterSlide": "time"
+  },
+  {
+   "question": "You are off sick for nine days, including a weekend. What do you need?",
+   "options": {
+    "A": "A fit note from your doctor",
+    "B": "Nothing",
+    "C": "A text to a colleague",
+    "D": "A self-certification only"
+   },
+   "answer": "A",
+   "slide": "If you are ill or going to be late",
+   "n": 5,
+   "afterSlide": "absence"
+  },
+  {
+   "question": "Where is smoking and vaping allowed?",
+   "options": {
+    "A": "Anywhere outside",
+    "B": "In a Company vehicle with the window open",
+    "C": "Only in your break, and off the premises",
+    "D": "In your own vehicle on site"
+   },
+   "answer": "C",
+   "slide": "Phones, breaks and smoking",
+   "n": 6,
+   "afterSlide": "phones"
+  },
+  {
+   "question": "Which two of these are not acceptable to wear in the office? Pick two.",
+   "options": {
+    "A": "Smart jeans",
+    "B": "A shirt",
+    "C": "Trousers",
+    "D": "Casual shorts",
+    "E": "A polo shirt",
+    "F": "A hoodie"
+   },
+   "answer": [
+    "D",
+    "F"
+   ],
+   "slide": "Dress and kit",
+   "type": "pickTwo",
+   "n": 7,
+   "afterSlide": "dress"
+  },
+  {
+   "question": "Where should work documents be saved?",
+   "options": {
+    "A": "On your desktop",
+    "B": "On a USB stick",
+    "C": "On SharePoint",
+    "D": "In your personal email"
+   },
+   "answer": "C",
+   "slide": "Leave it better than you found it",
+   "n": 8,
+   "afterSlide": "workplace"
+  },
+  {
+   "question": "A supplier gives you a gift worth about £40. What do you do?",
+   "options": {
+    "A": "Keep it and say nothing",
+    "B": "Share it with the team and say nothing",
+    "C": "Sell it",
+    "D": "Disclose it to the Managing Director"
+   },
+   "answer": "D",
+   "slide": "Representing Kensite",
+   "n": 9,
+   "afterSlide": "represent"
+  },
+  {
+   "question": "You take a good photo on a customer’s site. Can you post it on your own social media?",
+   "options": {
+    "A": "Not without permission",
+    "B": "Yes, if it looks professional",
+    "C": "Yes, if you do not name the customer",
+    "D": "Yes, if it is after working hours"
+   },
+   "answer": "A",
+   "slide": "Representing Kensite",
+   "n": 10,
+   "afterSlide": "represent"
+  },
+  {
+   "question": "You are thinking of taking a second job at weekends. What do you do?",
+   "options": {
+    "A": "Nothing, it is your own time",
+    "B": "Tell the Managing Director",
+    "C": "Tell a colleague",
+    "D": "Wait until someone asks"
+   },
+   "answer": "B",
+   "slide": "Representing Kensite",
+   "n": 11,
+   "afterSlide": "represent"
+  },
+  {
+   "question": "You are not sure whether something is allowed. What is the test from The Kensite Way?",
+   "options": {
+    "A": "Has anyone else done it?",
+    "B": "Would anyone find out?",
+    "C": "Is it written down anywhere?",
+    "D": "Would I be comfortable explaining this openly?"
+   },
+   "answer": "D",
+   "slide": "Where to find the rules",
+   "n": 12,
+   "afterSlide": "find"
+  }
+ ],
+ "howAsked": "Each question is shown straight after the slide named in afterSlide. The section result is shown after the last slide."
+}
