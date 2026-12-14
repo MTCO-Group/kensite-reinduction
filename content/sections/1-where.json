@@ -35,13 +35,56 @@
             {
               "content": [
                 {"heading": "How it works"},
-                {"text": "Six sections, at your own pace. Questions as you go, 12 in each section, with 80% to pass. You can retake them."}
+                {"text": "Six sections, at your own pace. Questions as you go, 12 or 13 in each section, with 80% to pass. You can retake them."}
               ]
             }
           ]
         },
         {"callout": "When all six are passed, you download your re-induction record and email it to your Line Manager and HR. Your scores and your answers in The Kensite Way print on it. Have Teams open. You will use Cora as you go."}
       ]
+    },
+    {
+      "id": "meetcora",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
+        {"heading": "Meet Cora"},
+        {"tagline": "You will use Cora in every section of this re-induction. Have Teams open."},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "Who Cora is"},
+                {"text": "Cora is our AI assistant for everything compliance. She lives in Microsoft Teams. Tell her about a problem and she runs it through the 1% Better Log. Ask her how something is done and she finds the SOP for you. If she is not available, it is all in the IMS folder."}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "How to reach her"},
+                {"list": [
+                  "Office based: open Teams on your computer",
+                  "Operational: open Teams on your own tablet",
+                  "Find Cora in your chats",
+                  "Type what you have seen, or what you need, in your own words"
+                ]}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "What to use her for"},
+                {"list": [
+                  "Something that went wrong, or nearly did",
+                  "An idea that would save time or money",
+                  "“How do I do this?” and she finds the SOP",
+                  "“Where is this form?” and she points you to it"
+                ]}
+              ]
+            }
+          ]
+        },
+        {"callout": "If Cora is not working when you need her, tell your Line Manager and carry on. Press Cora is not working on that screen, and your record will show it."}
+      ],
+      "notes": "New slide, added to the re-induction in December 2026. Wording taken from the Meet Cora slide in The Kensite Way."
     },
     {
       "id": "open",
