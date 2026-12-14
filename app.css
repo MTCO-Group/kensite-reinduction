@@ -306,3 +306,8 @@ main .wrap.narrow > .s-callout { margin: 18px 0 0; }
 .actions.tight { margin: 0 0 16px; }
 h3.saylabel { font-size: 17px; }
 .s-callout.target { margin: 24px 0 0; }
+
+/* ---------- time estimates ---------- */
+.time-total { font-weight: 700; margin: 0 0 16px; }
+.sec .meta.time::before { content: "\23F1"; margin-right: 6px; }
+.time-note { display: inline-block; font-size: 15px; font-weight: 700; padding: 6px 12px; border-radius: 6px; background: rgba(255,255,255,.9); color: var(--grey); margin: 0 0 8px !important; }

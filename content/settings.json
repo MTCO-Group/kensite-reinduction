@@ -5,27 +5,33 @@
   "sections": [
     {
       "id": "1-where",
-      "available": true
+      "available": true,
+      "minutes": 15
     },
     {
       "id": "2-kensite-way",
-      "available": true
+      "available": true,
+      "minutes": 90
     },
     {
       "id": "3-appraised",
-      "available": true
+      "available": true,
+      "minutes": 20
     },
     {
       "id": "4-ims",
-      "available": true
+      "available": true,
+      "minutes": 30
     },
     {
       "id": "5-safety",
-      "available": true
+      "available": true,
+      "minutes": 20
     },
     {
       "id": "6-house-rules",
-      "available": true
+      "available": true,
+      "minutes": 15
     }
   ],
   "text": {
@@ -113,7 +119,6 @@
     "completeAttach": "Email my record opens your own email, addressed to HR. Add your Line Manager, attach the PDF you downloaded and press send.",
     "completeNotStored": "Your record is made on this device when you press Download. It is not stored or sent anywhere by this app.",
     "pdfError": "The record could not be made in this browser. Try again, or try another browser on this device.",
-
     "emailSubject": "Re-induction record: {name}, {date}",
     "emailBody": "Hello,\n\nMy re-induction record is attached.\n\nBefore you send this: add your Line Manager to this email, and attach the PDF you downloaded.\n\n{name}",
     "recordTitle": "Re-induction record",
@@ -146,7 +151,15 @@
     "ackBadge": "Read and acknowledge. Not scored.",
     "ackWhere": "Where to find it",
     "openBreathe": "Open in Breathe",
-    "openIms": "Open in the IMS"
+    "openIms": "Open in the IMS",
+    "timeMinutes": "{m} minutes",
+    "timeOneHour": "1 hour",
+    "timeHours": "{h} hours",
+    "timeOneHourMinutes": "1 hour {m} minutes",
+    "timeHoursMinutes": "{h} hours {m} minutes",
+    "totalTime": "This takes about {time} in total, including the videos. You do not have to do it all in one go.",
+    "sectionTime": "About {minutes} minutes",
+    "sectionTimeNote": "This section takes about {minutes} minutes, including the questions."
   },
   "maxTyped": 200
 }

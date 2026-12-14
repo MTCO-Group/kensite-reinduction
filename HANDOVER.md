@@ -96,7 +96,7 @@ At the top of each quiz file, `"version": 1`. Increase it (to 2, and so on) when
 
 | File | What it holds |
 | --- | --- |
-| `settings.json` | Every piece of app wording (buttons, headings, the record's labels, the email subject and body), the HR email address, the **Cora Teams link** (`coraTeamsLink`, still the general Teams address until Cora's own link is added), the maximum typed answer length, and the section list. Setting `"available": false` on a section closes it ("Not open yet"). |
+| `settings.json` | Every piece of app wording (buttons, headings, the record's labels, the email subject and body), the HR email address, the **Cora Teams link** (`coraTeamsLink`, still the general Teams address until Cora's own link is added), the maximum typed answer length, and the section list. Setting `"available": false` on a section closes it ("Not open yet"). Each section's `minutes` is the time estimate shown on the first screen, on Home and against each section; the total is added up from them. The estimates include the four Kensite Way clips (about 40 minutes together). |
 | `reflect.json` | The Kensite Way questions about yourself, the four-point scale and the commitment. Each says which slide it comes before or after. |
 | `cora.json` | The five Cora tasks in sections 2 to 6, and the "if Cora is not working" line. |
 | `acknowledgements.json` | Read-and-acknowledge steps. Holds PO22 The Kensite Way, after the "The minimum, every day" slide in The Kensite Way. Put direct links in `breatheLink` and `imsLink` to show Open in Breathe and Open in the IMS buttons; while they are empty, only the written directions and the Ask Cora box show. |

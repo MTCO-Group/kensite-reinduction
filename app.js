@@ -32,6 +32,17 @@
   }
   function firstKey(o) { return Object.keys(o)[0]; }
   function pct(score, total) { return Math.round((score / total) * 100); }
+  function minutesFor(sid) { return C.settings.sections[C.order.indexOf(sid)].minutes || 0; }
+  function fmtTime(mins) {
+    var h = Math.floor(mins / 60), m = mins % 60;
+    if (!h) return t('timeMinutes', { m: m });
+    if (!m) return h === 1 ? t('timeOneHour') : t('timeHours', { h: h });
+    return h === 1 ? t('timeOneHourMinutes', { m: m }) : t('timeHoursMinutes', { h: h, m: m });
+  }
+  function totalTimeLine() {
+    var total = C.order.reduce(function (n, sid) { return n + minutesFor(sid); }, 0);
+    return total ? '<p class="time-total">' + T('totalTime', { time: fmtTime(total) }) + '</p>' : '';
+  }
 
   /* ------------------------------------------------------------------ content */
 
@@ -384,7 +395,7 @@
     var body = '<div class="wrap narrow"><div class="panel">' +
       '<img class="logo-lg" src="assets/kensite-logo.png" alt="' + T('logoAlt') + '">' +
       '<h1 class="screen">' + T('appTitle') + '</h1>' +
-      '<p class="intro">' + T('detailsIntro') + '</p>' +
+      '<p class="intro">' + T('detailsIntro') + '</p>' + totalTimeLine() +
       '<p class="notice">' + T('detailsRecordNotice') + '</p>' +
       storageBanner() +
       '<form id="details" novalidate>' +
@@ -436,12 +447,13 @@
       return '<li class="sec ' + st + '"><span class="num">' + sec.section + '</span><div class="body">' +
         '<span class="chip ' + st + '">' + T(chip) + '</span>' +
         '<h2>' + esc(sec.title) + '</h2>' + (meta ? '<p class="meta">' + esc(meta) + '</p>' : '') +
+        (st !== 'passed' && minutesFor(sid) ? '<p class="meta time">' + T('sectionTime', { minutes: minutesFor(sid) }) + '</p>' : '') +
         '</div>' + btn + '</li>';
     }).join('');
     var d = S.details;
     var body = '<div class="wrap">' +
       '<h1 class="screen">' + T('homeHeading') + '</h1>' +
-      '<p>' + T('homeFor', { name: d.name, job: d.jobTitle, manager: d.lineManager }) + '</p>' +
+      '<p>' + T('homeFor', { name: d.name, job: d.jobTitle, manager: d.lineManager }) + '</p>' + totalTimeLine() +
       storageBanner() +
       (passed === total ? '<div class="notice done"><p>' + T('homeAllPassed') + '</p><a class="btn" href="#/complete">' + T('goToRecord') + '</a></div>' : '') +
       '<div class="overall"><p>' + T('homeProgress', { passed: passed, total: total }) + '</p>' +
@@ -466,7 +478,8 @@
     var body, mainClass = '';
     if (step.type === 'slide') {
       mainClass = 'slide look-' + (step.slide.look || 'white');
-      body = '<div class="wrap">' + renderBlocks(step.slide.blocks) + '</div>';
+      body = '<div class="wrap">' + (n === 0 && minutesFor(sid) ? '<p class="time-note">' + T('sectionTimeNote', { minutes: minutesFor(sid) }) + '</p>' : '') +
+        renderBlocks(step.slide.blocks) + '</div>';
     } else if (step.type === 'question') {
       body = questionBody(sid, att, step.q);
     } else {
