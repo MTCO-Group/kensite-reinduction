@@ -174,6 +174,79 @@
       "notes": "Play the clip opens YouTube in the browser. Come back afterwards and move to the next slide."
     },
     {
+      "id": "easy",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "After the clip | Easy to deal with"},
+        {"heading": "Make Kensite easy to buy from"},
+        {"tagline": "It is not the customer’s job to make it easy for us. It is our job to make Kensite excellent to deal with, at every step."},
+        {
+          "cards": [
+            {
+              "content": [
+                {"heading": "In the yard"},
+                {"text": "An order has a desk on it, but no chair. Do you load it as it is?"},
+                {"list": [
+                  "Check it with the hire desk.",
+                  "If the answer is “that’s the order”, do not leave it there. Ask them to call the customer while you are standing there, or to email the customer with you copied in, so you see the answer.",
+                  "If it still does not look right, raise it with your manager."
+                ]}
+              ]
+            },
+            {
+              "content": [
+                {"heading": "In the office"},
+                {"text": "A customer rings and tells you what they need. Do you ask them to put it in an email?"},
+                {"list": [
+                  "No. They have told you once. That is enough.",
+                  "Type it up while you are on the call and email it to yourself.",
+                  "Read it back before they hang up, so you both know it is right."
+                ]}
+              ]
+            },
+            {
+              "accent": "grey",
+              "content": [
+                {"heading": "Everywhere else"},
+                {"list": [
+                  "A question you cannot answer: “Leave it with me”, and call back when you said you would. Do not pass them round.",
+                  "A delivery running late: the customer hears it from us first, not when they chase.",
+                  "An invoice: the PO number on it first time, so their accounts team does not have to query it.",
+                  "A colleague asks for something: make it easy for them too. It counts inside the business as well."
+                ]}
+              ]
+            }
+          ]
+        },
+        {"callout": "Every time the customer has to do the work, we are harder to deal with. Every time we spot it and sort it, we are the easy choice."}
+      ],
+      "notes": "New slide, added to the re-induction in December 2026. Not from the content pack."
+    },
+    {
+      "id": "easyjob",
+      "look": "light",
+      "blocks": [
+        {"eyebrow": "After the clip | Easy to deal with"},
+        {"heading": "Their job, or ours?"},
+        {"tagline": "Ask it at every step: am I making this easy for them, or easy for me?"},
+        {
+          "table": {
+            "header": ["Harder to deal with", "Easy to deal with"],
+            "rows": [
+              ["“That’s what was on the order.”", "“This looks odd. Let me check with the customer before it goes.”"],
+              ["“Can you put that in an email?”", "Typing it up while they are still on the phone."],
+              ["“That’s not my department.”", "“Leave it with me. I will find out and call you back by three.”"],
+              ["Waiting for the customer to chase.", "Telling them before they have to ask."],
+              ["“They should have said.”", "Asking the question they did not think to ask."],
+              ["Sending out a unit you would not want to receive.", "Checking it as if you were the customer."]
+            ]
+          }
+        },
+        {"callout": "The hot dog cost almost nothing. What it was worth was a customer who felt looked after. Most of the time, being easy to deal with costs us nothing at all."}
+      ],
+      "notes": "New slide, added to the re-induction in December 2026. Not from the content pack."
+    },
+    {
       "id": "cando",
       "look": "white",
       "blocks": [
