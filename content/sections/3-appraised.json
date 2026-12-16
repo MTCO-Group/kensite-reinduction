@@ -396,13 +396,13 @@
             {
               "number": "End of the plan",
               "heading": "Outcome",
-              "text": "Plan met: it is closed. Plan not met: it goes to the Managing Director."
+              "text": "Plan met: it is closed. Plan not met: it moves to a formal capability hearing under PO06, which can lead to a warning."
             }
           ]
         },
-        {"callout": "Your Line Manager does not give a warning and does not dismiss. Both are decided only at a formal hearing under PO06, arranged by the Managing Director."}
+        {"callout": "Your Line Manager manages your performance, with the full backing of the business. Under PO06, your Line Manager has the authority to give formal warnings, up to a final written warning."}
       ],
-      "notes": "SOP-R2E-06 page 2 and PO25 section 9.3. The plan is HR06 Performance Improvement Plan, normally four to eight weeks."
+      "notes": "SOP-R2E-06 page 2 and PO25 section 9.3. The plan is HR06 Performance Improvement Plan, normally four to eight weeks. Who can give a warning is PO06 section 7, Disciplinary Authority. Corrected in December 2026: the pack said the Line Manager does not give warnings."
     },
     {
       "id": "speak",

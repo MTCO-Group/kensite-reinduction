@@ -1,7 +1,7 @@
 {
  "section": 3,
  "title": "How You’re Appraised",
- "version": 1,
+ "version": 2,
  "passMark": 10,
  "questions": [
   {
@@ -135,10 +135,10 @@
    "afterSlide": "result"
   },
   {
-   "question": "A plan is not met. Who can give a warning?",
+   "question": "A plan is not met and it goes to a formal hearing under PO06. Who has the authority to give you a written warning?",
    "options": {
-    "A": "Your Line Manager, at the final review",
-    "B": "Only a formal hearing under PO06, arranged by the Managing Director",
+    "A": "Only the Managing Director",
+    "B": "Your Line Manager",
     "C": "HR Admin",
     "D": "The three colleagues who completed HR27"
    },
