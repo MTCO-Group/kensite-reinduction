@@ -2,6 +2,7 @@
   "section": 4,
   "title": "The IMS",
   "practicalAfter": "coratry",
+  "targetSlide": "cora",
   "slides": [
     {
       "id": "cover",
@@ -81,19 +82,19 @@
       "look": "light",
       "blocks": [
         {"eyebrow": "Section 4 of 6 | The IMS"},
-        {"heading": "Two ways to find anything"},
+        {"heading": "Three ways to find anything"},
         {
           "cards": [
             {
               "content": [
-                {"heading": "Ask Cora"},
-                {"text": "Cora is there to make the IMS easier to use. Message her on Teams, ask in your own words, and she finds the SOP, policy or form for you."}
+                {"heading": "Go to the IMS folder"},
+                {"text": "Everything is in the IMS folder on SharePoint: 01 The Kensite Way - Our IMS. SOPs are in 02. IMS Processes, forms in 03. IMS Forms and Templates, and policies in 05. Kensite Policies."}
               ]
             },
             {
               "content": [
-                {"heading": "Go to the folder"},
-                {"text": "Everything Cora uses is in the IMS folder on SharePoint. If Cora is not working, or you want to look for yourself, it is all there."}
+                {"heading": "Check Breathe for policies"},
+                {"text": "Every current policy is also on your own Breathe account. Open it at any time from a phone, tablet or computer."}
               ]
             },
             {
@@ -104,7 +105,7 @@
             }
           ]
         },
-        {"callout": "It is a big system until you know your way around. You do not need to learn it all. You need to know it is there, and how to ask."}
+        {"callout": "It is a big system until you know your way around. You do not need to learn it all. You need to know it is there, and how to find your way round it."}
       ]
     },
     {
@@ -130,7 +131,7 @@
             {
               "content": [
                 {"heading": "Cora"},
-                {"text": "Our AI assistant for everything compliance. Ask her on Teams and she finds the SOP or document for you."}
+                {"text": "Our AI assistant for the 1% Better Log. Tell her on Teams about a problem or a better way. She is not for finding documents: use the IMS folder for that."}
               ]
             },
             {
@@ -225,7 +226,7 @@
             }
           ]
         },
-        {"callout": "Not sure how to do something? There is probably an SOP for it. Ask Cora, look in folder 02. IMS Processes, or ask your Line Manager."}
+        {"callout": "Not sure how to do something? There is probably an SOP for it. Look in folder 02. IMS Processes, or ask your Line Manager."}
       ]
     },
     {
@@ -280,9 +281,28 @@
             }
           ]
         },
-        {"callout": "Not sure? Ask. Ask Cora or your Line Manager before you do it."},
+        {"callout": "Not sure? Check the SOP in the IMS folder, or ask your Line Manager before you do it."},
         {"small": "If an SOP is wrong or out of date, say so and it gets fixed. Until it changes, we work to it."}
       ]
+    },
+    {
+      "id": "coratry",
+      "look": "white",
+      "blocks": [
+        {"eyebrow": "Section 4 of 6 | The IMS"},
+        {"heading": "Now find it for real"},
+        {"tagline": "Do these three things now, before you go on. It takes about five minutes."},
+        {
+          "steps": [
+            {"number": "1", "heading": "Open the IMS folder", "text": "On SharePoint, open 01 The Kensite Way - Our IMS. If you cannot find it, ask your Line Manager to show you."},
+            {"number": "2", "heading": "Find an SOP", "text": "Open folder 02. IMS Processes and find SOP-I2C-01 Accident and Incident Reporting and Investigation. Open it and read it."},
+            {"number": "3", "heading": "Find one of your own", "text": "Find one SOP that covers your own job. If you are not sure where to start, open the Master IMS Register."}
+          ]
+        },
+        {"callout": "Use the folder numbers. SOPs are in 02, forms in 03 and policies in 05. Anything in an Archive folder is out of date."},
+        {"small": "The next two questions are not answered on these slides. Look them up in SOP-I2C-01. If you cannot open the IMS folder, tell your Line Manager and carry on."}
+      ],
+      "notes": "Rewritten in December 2026: people now find documents in the IMS folder themselves, not through Cora."
     },
     {
       "id": "current",
@@ -432,7 +452,7 @@
             ]
           }
         },
-        {"callout": "Do this today: open Breathe, find the policies and look through each one. If anything is unclear, ask your Line Manager or Cora."}
+        {"callout": "Do this today: open Breathe or the IMS folder 05. Kensite Policies, find the policies and look through each one. If anything is unclear, ask your Line Manager."}
       ]
     },
     {
@@ -589,7 +609,7 @@
             {
               "content": [
                 {"heading": "Who Cora is"},
-                {"text": "Cora is our AI assistant for everything compliance. She lives in Microsoft Teams. Tell her about a problem and she runs it through the 1% Better Log. Ask her how something is done and she finds the SOP for you. If she is not available, it is all in the IMS folder."}
+                {"text": "Cora is our AI assistant for the 1% Better Log. She lives in Microsoft Teams. Tell her about a problem, a near miss or a better way, and she logs it, asks why it happened and chases it to done."}
               ]
             },
             {
@@ -612,45 +632,15 @@
                   "list": [
                     "Something that went wrong, or nearly did",
                     "An idea that would save time or money",
-                    "“How do I do this?” and she finds the SOP",
-                    "“Where is this form?” and she points you to it"
+                    "Something that keeps happening and slows you down",
+                    "A customer or supplier problem that needs fixing for good"
                   ]
                 }
               ]
             }
           ]
         },
-        {"callout": "Try it now. Open Teams, find Cora and say hello. Then, this week, tell her one thing you have noticed."}
-      ]
-    },
-    {
-      "id": "coratry",
-      "look": "white",
-      "blocks": [
-        {"eyebrow": "Section 4 of 6 | The IMS"},
-        {"heading": "Now try Cora for real"},
-        {"tagline": "Do these three things now, before you go on. It takes about five minutes."},
-        {
-          "steps": [
-            {
-              "number": "1",
-              "heading": "Say hello",
-              "text": "Open Teams, find Cora and type: “Hi Cora. What can you help me with?”"
-            },
-            {
-              "number": "2",
-              "heading": "Ask how something is done",
-              "text": "Type: “What do I do if there is a serious accident?” Read her answer and open the SOP she points you to."
-            },
-            {
-              "number": "3",
-              "heading": "Ask one of your own",
-              "text": "Ask her something you want to know about your own job, such as: “Which SOPs cover my role?”"
-            }
-          ]
-        },
-        {"callout": "Your target for this week: log one more thing you have noticed with Cora, and one near miss or hazard with the QR code. Real ones, from what you see as you work."},
-        {"small": "The next two questions are not answered on these slides. You will need to ask Cora. If she is not working, tell your Line Manager and carry on."}
+        {"callout": "Your target for this week: log one more thing you have noticed with Cora, and one near miss or hazard with the QR code. Real ones, from what you see as you work."}
       ]
     },
     {

@@ -625,7 +625,7 @@
             {
               "content": [
                 {"heading": "Who Cora is"},
-                {"text": "Cora is our AI assistant for everything compliance. She lives in Microsoft Teams. Tell her about a problem and she runs it through the 1% Better Log. Ask her how something is done and she finds the SOP for you. If she is not available, it is all in the IMS folder."}
+                {"text": "Cora is our AI assistant for the 1% Better Log. She lives in Microsoft Teams. Tell her about a problem, a near miss or a better way, and she logs it, asks why it happened and chases it to done."}
               ]
             },
             {
@@ -648,8 +648,8 @@
                   "list": [
                     "Something that went wrong, or nearly did",
                     "An idea that would save time or money",
-                    "“How do I do this?” and she finds the SOP",
-                    "“Where is this form?” and she points you to it"
+                    "Something that keeps happening and slows you down",
+                    "A customer or supplier problem that needs fixing for good"
                   ]
                 }
               ]

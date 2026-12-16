@@ -104,6 +104,7 @@
         ids[sl.id] = true;
         (sl.blocks || []).forEach(function (b) { checkBlock(b, f + ', slide "' + sl.id + '"', p); });
       });
+      if (sec.targetSlide && !ids[sec.targetSlide]) p.push(f + ': targetSlide names a slide that is not there: "' + sec.targetSlide + '".');
       if (sec.practicalAfter && !ids[sec.practicalAfter]) p.push(f + ': practicalAfter names a slide that is not there: "' + sec.practicalAfter + '".');
       if (typeof quiz.version !== 'number') p.push(qf + ': version should be a number.');
       if (typeof quiz.passMark !== 'number') p.push(qf + ': passMark should be a number.');
@@ -553,11 +554,18 @@
   function openCoraBtn() {
     return '<p class="cora-row"><a class="btn secondary" href="' + esc(C.settings.coraTeamsLink) + '" target="_blank" rel="noopener">' + T('openCora') + '</a></p>';
   }
-  function downBlock(rec, downText) {
-    return '<div class="down">' +
-      '<button type="button" class="btn small quiet-border" data-act="down"' + (rec.down ? ' hidden' : '') + '>' + T('coraDown') + '</button>' +
+  function openImsBtn() {
+    return C.settings.imsLink ? '<p class="cora-row"><a class="btn secondary" href="' + esc(C.settings.imsLink) + '" target="_blank" rel="noopener">' + T('openImsFolder') + '</a></p>' : '';
+  }
+  function whereList(where) {
+    return '<h3 class="saylabel">' + T('imsWhere') + '</h3><ul class="where">' + where.map(function (w) { return '<li>' + esc(w) + '</li>'; }).join('') + '</ul>';
+  }
+  /* ims: true for the IMS look-ups, false for Cora */
+  function downBlock(rec, downText, ims) {
+    return '<div class="down" data-ims="' + (ims ? 1 : 0) + '">' +
+      '<button type="button" class="btn small quiet-border" data-act="down"' + (rec.down ? ' hidden' : '') + '>' + T(ims ? 'imsDown' : 'coraDown') + '</button>' +
       '<div class="down-msg" ' + (rec.down ? '' : 'hidden') + '><p class="notice">' + esc(downText) + '</p>' +
-      '<p class="note">' + T('coraDownRecorded', { date: fmtDate(rec.downAt) }) + '</p></div></div>';
+      '<p class="note">' + T(ims ? 'imsDownRecorded' : 'coraDownRecorded', { date: fmtDate(rec.downAt) }) + '</p></div></div>';
   }
   function bindDown(rec, done) {
     var b = app.querySelector('[data-act="down"]');
@@ -566,7 +574,8 @@
       b.hidden = true;
       var m = app.querySelector('.down-msg');
       m.hidden = false;
-      m.querySelector('.note').textContent = t('coraDownRecorded', { date: fmtDate(rec.downAt) });
+      var ims = app.querySelector('.down').getAttribute('data-ims') === '1';
+      m.querySelector('.note').textContent = t(ims ? 'imsDownRecorded' : 'coraDownRecorded', { date: fmtDate(rec.downAt) });
       done();
     });
   }
@@ -652,14 +661,14 @@
     tryCora: {
       body: function (sid) {
         var sl = slideById(sid, C.sections[sid].practicalAfter), rec = S.tryCora;
-        return badge('withCora') + '<h2 class="qtext">' + esc(blocksOf(sl, 'heading')[0] || '') + '</h2>' +
+        return badge('withIms') + '<h2 class="qtext">' + esc(blocksOf(sl, 'heading')[0] || '') + '</h2>' +
           blocksOf(sl, 'tagline').map(function (x) { return '<p class="intro">' + esc(x) + '</p>'; }).join('') +
           renderBlocks(sl.blocks.filter(function (b) { return firstKey(b) === 'steps'; })) +
-          openCoraBtn() +
+          openImsBtn() +
           blocksOf(sl, 'callout').map(function (x) { return '<p class="s-callout">' + esc(x) + '</p>'; }).join('') +
           blocksOf(sl, 'small').map(function (x) { return '<p class="note">' + esc(x) + '</p>'; }).join('') +
           tickBox('tick', t('tryCoraConfirm'), rec.done) +
-          downBlock(rec, C.cora.ifCoraIsDown);
+          downBlock(rec, C.cora.ifImsIsDown, true);
       },
       bind: function (sid, step, done) {
         var rec = S.tryCora;
@@ -699,8 +708,12 @@
     },
     cora: {
       body: function (sid, step) {
-        var task = step.task, rec = S.cora[task.id] || {}, h = badge('withCora') + '<h2 class="qtext">' + esc(task.heading) + '</h2>';
-        if (task.type === 'log') {
+        var task = step.task, rec = S.cora[task.id] || {}, find = task.type === 'find';
+        var h = badge(find ? 'withIms' : 'withCora') + '<h2 class="qtext">' + esc(task.heading) + '</h2>';
+        if (find) {
+          h += '<p class="intro">' + esc(task.find) + '</p>' + whereList(task.where) + openImsBtn() +
+            '<p class="intro">' + esc(task.then) + '</p>';
+        } else if (task.type === 'log') {
           h += '<p class="intro">' + esc(task.intro) + '</p>' +
             '<ol class="numbered">' + task.steps.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ol>' +
             '<p class="example">' + esc(task.example) + '</p>' +
@@ -711,7 +724,7 @@
             openCoraBtn() + '<p class="intro">' + esc(task.then) + '</p>';
         }
         return h + textBox('ans', rec.answer, '<label for="ans">' + esc(task.answer.label) + '</label>') +
-          tickBox('tick', task.confirm, rec.ticked) + downBlock(rec, C.cora.ifCoraIsDown);
+          tickBox('tick', task.confirm, rec.ticked) + downBlock(rec, find ? C.cora.ifImsIsDown : C.cora.ifCoraIsDown, find);
       },
       bind: function (sid, step, done) {
         var id = step.task.id, rec = S.cora[id] || (S.cora[id] = {});
@@ -830,9 +843,7 @@
         '<input type="' + (two ? 'checkbox' : 'radio') + '" name="q" value="' + esc(k) + '"' + (on ? ' checked' : '') + (off ? ' disabled' : '') + '>' +
         '<span class="key" aria-hidden="true">' + esc(k) + '</span><span>' + esc(q.options[k]) + '</span></label>';
     }).join('');
-    var cora = q.type === 'askCora'
-      ? '<p class="badge-cora">' + T('needCora') + '</p><p class="cora-row"><a class="btn secondary" href="' + esc(C.settings.coraTeamsLink) + '" target="_blank" rel="noopener">' + T('openCora') + '</a></p>'
-      : '';
+    var cora = q.type === 'findIms' ? '<p class="badge-cora">' + T('needIms') + '</p>' + openImsBtn() : '';
     return '<div class="wrap narrow">' +
       '<p class="qlabel">' + T('questionOf', { n: pos, total: quiz.questions.length }) + '</p>' + cora +
       '<h2 class="qtext" id="qtext">' + esc(q.question) + '</h2>' +
@@ -902,7 +913,8 @@
   /* ------------------------------------------------------------------ screen: re-induction complete */
 
   function screenComplete() {
-    var p = practicalSlide(), target = p ? blocksOf(p.slide, 'callout')[0] : '';
+    var p = practicalSlide(), tsl = p && C.sections[p.sid].targetSlide ? slideById(p.sid, C.sections[p.sid].targetSlide) : p && p.slide;
+    var target = tsl ? blocksOf(tsl, 'callout')[0] : '';
     var body = '<div class="wrap narrow"><div class="panel">' +
       '<h1 class="screen">' + T('completeHeading') + '</h1>' +
       '<p class="intro">' + T('completeIntro', { date: fmtDate(completedAt()) }) + '</p>' +
@@ -1015,9 +1027,9 @@
       y += 6;
 
       var p = practicalSlide(), tc = S.tryCora, ims = p && passedAttempt(p.sid);
-      var askQs = ims ? C.quizzes[p.sid].questions.filter(function (q) { return q.type === 'askCora'; }) : [];
+      var askQs = ims ? C.quizzes[p.sid].questions.filter(function (q) { return q.type === 'findIms'; }) : [];
       var askScore = askQs.filter(function (q) { return isCorrect(q, ims.answers[q.n]); }).length;
-      var pr = tc.done ? Rt('recordPracticalDone', { date: fmtDate(tc.at) }) : tc.down ? Rt('recordCoraDown', { date: fmtDate(tc.downAt) }) : '';
+      var pr = tc.done ? Rt('recordPracticalDone', { date: fmtDate(tc.at) }) : tc.down ? Rt('recordImsDown', { date: fmtDate(tc.downAt) }) : '';
       [[Rt('recordPractical'), pr], [Rt('recordAskCora'), Rt('resultScore', { score: askScore, total: askQs.length })], [Rt('recordCompleted'), fmtDate(completedAt())]].concat(C.ack.items.map(function (it) {
         var a = S.ack[it.id] || {};
         return [it.document, a.ticked ? it.record + ', ' + fmtDate(a.at) : ''];
@@ -1059,7 +1071,7 @@
       heading(C.cora.title, 14);
       C.cora.tasks.forEach(function (task) {
         var rec = S.cora[task.id] || {}, sec = C.sections[task.section];
-        var asked = task.say ? Rt('recordAsked', { say: task.say }) : task.heading;
+        var asked = task.type === 'find' ? Rt('recordFound', { find: task.record || task.find }) : task.say ? Rt('recordAsked', { say: task.say }) : task.heading;
         ensure(LH(9) * 2 + LH(10) * 2 + 4);
         var did = rec.ticked && rec.answer && String(rec.answer).trim();
         para(Rt('sectionLabel', { n: sec.section, total: C.order.length }) + ': ' + sec.title + (did ? ', ' + fmtDate(rec.at) : ''), 'bold', 9, GREEN, 0.3);
@@ -1068,7 +1080,7 @@
           para(task.answer.label, 'normal', 9, GREY, 0.3);
           para(rec.answer, 'normal', 10, GREY, 2.5);
         } else {
-          para(Rt('recordCoraDown', { date: fmtDate(rec.downAt) }), 'normal', 10, GREY, 2.5);
+          para(Rt(task.type === 'find' ? 'recordImsDown' : 'recordCoraDown', { date: fmtDate(rec.downAt) }), 'normal', 10, GREY, 2.5);
         }
       });
 
@@ -1093,6 +1105,7 @@
     var body = '<div class="wrap narrow"><div class="panel">' +
       '<h1 class="screen">' + T('helpHeading') + '</h1>' +
       block('helpAskHeading', 'helpAsk') +
+      block('helpImsHeading', 'helpIms') +
       block('helpCoraHeading', 'helpCora') +
       block('helpSavedHeading', 'helpSaved') +
       (S.details ? '<div class="helpblock"><h2 class="sub">' + T('helpDetailsHeading') + '</h2><p><a class="btn secondary" href="#/details">' + T('helpDetails') + '</a></p></div>' +

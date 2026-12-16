@@ -59,8 +59,8 @@ Each block is one thing on the screen. To change wording, find the text and chan
 
 ```json
 {"heading": "Meet Cora"},
-{"text": "Cora is our AI assistant for everything compliance."},
-{"callout": "Try it now. Open Teams, find Cora and say hello."}
+{"text": "Cora is our AI assistant for the 1% Better Log."},
+{"callout": "Your target for this week: log one more thing with Cora."}
 ```
 
 The block types are: `eyebrow`, `title`, `heading`, `tagline`, `lede`, `text`, `small`, `statement`, `closing`, `next`, `attribution`, `footer`, `big`, `stat`, `callout`, `cards`, `grid`, `steps`, `wordSteps`, `rows`, `table`, `columns`, `flywheel`, `clipLabel`, `clipTitle`, `clipBy`, `clipAsk` and `play` (a video link: `{"play": {"text": "...", "url": "..."}}`; it opens in a new tab). Copy an existing block of the same type when adding one.
@@ -85,7 +85,7 @@ Questions are in `app/content/quizzes/<section>.json`. Each one looks like this:
 ```
 
 - `answer` is the letter of the right option. A pick-two question has `"type": "pickTwo"` and `"answer": ["D", "F"]`.
-- `"type": "askCora"` marks it "You need Cora for this one" with an Open Cora button.
+- `"type": "findIms"` marks it "Look this one up in the IMS folder". Use it for a question whose answer is in an IMS document, not on the slides.
 - `afterSlide` is the `id` of the slide it is asked after.
 - `slide` is the title shown in the "go back over these" list when someone does not pass. It is not shown anywhere else.
 - `passMark` at the top of the file is the number needed to pass: 10 of 12, and 11 of 13 in The Kensite Way. The result screen and the record work the numbers out from the file.
@@ -99,25 +99,27 @@ At the top of each quiz file, `"version": 1`. Increase it (to 2, and so on) when
 
 | File | What it holds |
 | --- | --- |
-| `settings.json` | Every piece of app wording (buttons, headings, the record's labels, the email subject and body), the HR email address, the **Cora Teams link** (`coraTeamsLink`, still the general Teams address until Cora's own link is added), the maximum typed answer length, and the section list. Setting `"available": false` on a section closes it ("Not open yet"). Each section's `minutes` is the time estimate shown on the first screen, on Home and against each section; the total is added up from them. The estimates include the four Kensite Way clips (about 40 minutes together). |
+| `settings.json` | Every piece of app wording (buttons, headings, the record's labels, the email subject and body), the HR email address, the **Cora Teams link** (`coraTeamsLink`, still the general Teams address until Cora's own link is added), the **IMS folder link** (`imsLink`: while it is empty, no Open the IMS folder button shows, only the written folder path), the maximum typed answer length, and the section list. Setting `"available": false` on a section closes it ("Not open yet"). Each section's `minutes` is the time estimate shown on the first screen, on Home and against each section; the total is added up from them. The estimates include the four Kensite Way clips (about 40 minutes together). |
 | `reflect.json` | The Kensite Way questions about yourself: for each value a question before it, a clip question, three check questions and a look-back question (when did you last fall short, and what would you do differently). Also the four-point scale, and the commitment: the value to work on, one thing to do differently, and a tick to commit to all five values. Each says which slide it comes before or after. |
-| `cora.json` | The five Cora tasks in sections 2 to 6, and the "if Cora is not working" line. |
-| `acknowledgements.json` | Read-and-acknowledge steps. Holds PO22 The Kensite Way, after the "The minimum, every day" slide in The Kensite Way. Put direct links in `breatheLink` and `imsLink` to show Open in Breathe and Open in the IMS buttons; while they are empty, only the written directions and the Ask Cora box show. |
+| `cora.json` | The tasks in sections 2 to 6. One is done with Cora (`"type": "log"`: log a real problem or idea in the 1% Better Log). The other four are IMS look-ups (`"type": "find"`): what to find, where to look, what to type, and `record`, the short name printed on the record. Also the "if Cora is not working" and "if you cannot open the IMS folder" lines. Cora is only used for logging: she does not reliably answer policy questions, so people find documents in the IMS folder themselves. |
+| `acknowledgements.json` | Read-and-acknowledge steps. Holds PO22 The Kensite Way, after the "The minimum, every day" slide in The Kensite Way. Put direct links in `breatheLink` and `imsLink` to show Open in Breathe and Open in the IMS buttons; while they are empty, only the written directions show. |
 
 ## How a section runs
 
-For each slide, in order: any "before" question about yourself, the slide, the Try Cora screen (IMS only, after `coratry`), that slide's scored questions, the clip question, the check questions, the Cora notice (once) and Cora task, the PO22 acknowledgement, then the commitment. Scored questions do not show right or wrong. The result shows after the last slide. On a pass the next section opens; on a fail the person sees which slides to go back over and retakes all 12. Every attempt is counted. Passed sections cannot be retaken.
+For each slide, in order: any "before" question about yourself, the slide, the IMS practical, "Now find it for real" (IMS only, after `coratry`; the slide id is kept from when it was a Cora practical), that slide's scored questions, the clip question, the check questions, the Cora notice (once) and Cora task, the PO22 acknowledgement, then the commitment. Scored questions do not show right or wrong. The result shows after the last slide. On a pass the next section opens; on a fail the person sees which slides to go back over and retakes all 12. Every attempt is counted. Passed sections cannot be retaken.
 
 Answers about yourself, the Cora tasks, Try Cora and the PO22 tick are kept on a retake.
 
 ## The record
 
-Page 1: name, job title, Line Manager, pass mark, a row per section (score, %, attempts to pass, date passed, quiz version), Cora practical date, Ask Cora score, completion date, the PO22 acknowledgement and date, the statement, and signature lines. Page 2 onwards, "The Kensite Way: my answers": every answer exactly as given, the commitment, and Working with Cora (what they were asked, what they typed and the date, or "Cora not available" and the date). The footer is on every page. It normally fits on three pages.
+Page 1: name, job title, Line Manager, pass mark, a row per section (score, %, attempts to pass, date passed, quiz version), IMS practical date, IMS look-up questions score, completion date, the PO22 acknowledgement and date, the statement, and signature lines. Page 2 onwards, "The Kensite Way: my answers": every answer exactly as given, the commitment, and Cora and the IMS (what they logged or found, what they typed and the date, or "Cora not available" or "Could not open the IMS folder" and the date). The footer is on every page. It normally fits on three pages.
 
 Email my record opens the person's own email to hr@kensite.co.uk with the subject "Re-induction record: [name], [date]". They add their Line Manager and attach the PDF.
 
 ## Still to do
 
 - Add Cora's own Teams link to `coraTeamsLink` in `settings.json`.
+- Add the IMS folder's SharePoint link to `imsLink` in `settings.json`, to show an Open the IMS folder button on every look-up.
+- The weekly target on the final screen is the callout on the slide named by `targetSlide` in `sections/4-ims.json` (the Meet Cora slide).
 - Optionally add the Breathe and IMS links for PO22 in `acknowledgements.json`.
 - Host it and test it on a phone and a tablet.

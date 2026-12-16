@@ -352,7 +352,7 @@
           ]
         },
         {"callout": "Every injury is recorded, however small. No one is disciplined for honest reporting. We look for the gap in the system, not someone to blame."},
-        {"small": "The full procedure is SOP-I2C-01 Accident and Incident Reporting and Investigation, in the IMS folder 02. IMS Processes. Or ask Cora."}
+        {"small": "The full procedure is SOP-I2C-01 Accident and Incident Reporting and Investigation, in the IMS folder 02. IMS Processes."}
       ]
     },
     {
@@ -383,7 +383,7 @@
                     "Fire: SOP-I2C-03 Fire Evacuation Procedure",
                     "Spills: SOP-GOV-17 Environmental Incident Response",
                     "Both in the IMS folder 02. IMS Processes",
-                    "Or ask Cora on Teams"
+                    "Or ask your Line Manager"
                   ]
                 }
               ]

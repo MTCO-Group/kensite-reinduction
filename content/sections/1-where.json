@@ -40,7 +40,7 @@
             }
           ]
         },
-        {"callout": "When all six are passed, you download your re-induction record and email it to your Line Manager and HR. Your scores and your answers in The Kensite Way print on it. Have Teams open. You will use Cora as you go."}
+        {"callout": "When all six are passed, you download your re-induction record and email it to your Line Manager and HR. Your scores and your answers in The Kensite Way print on it. Have Teams and the IMS folder on SharePoint open. You will use both as you go."}
       ]
     },
     {
@@ -49,13 +49,13 @@
       "blocks": [
         {"eyebrow": "Section 1 of 6 | Where We’ve Been, Where We’re Going"},
         {"heading": "Meet Cora"},
-        {"tagline": "You will use Cora in every section of this re-induction. Have Teams open."},
+        {"tagline": "You will use Cora in this re-induction to log a real problem or idea. Have Teams open."},
         {
           "cards": [
             {
               "content": [
                 {"heading": "Who Cora is"},
-                {"text": "Cora is our AI assistant for everything compliance. She lives in Microsoft Teams. Tell her about a problem and she runs it through the 1% Better Log. Ask her how something is done and she finds the SOP for you. If she is not available, it is all in the IMS folder."}
+                {"text": "Cora is our AI assistant for the 1% Better Log. She lives in Microsoft Teams. Tell her about a problem, a near miss or a better way, and she logs it, asks why it happened and chases it to done."}
               ]
             },
             {
@@ -75,14 +75,14 @@
                 {"list": [
                   "Something that went wrong, or nearly did",
                   "An idea that would save time or money",
-                  "“How do I do this?” and she finds the SOP",
-                  "“Where is this form?” and she points you to it"
+                  "Something that keeps happening and slows you down",
+                  "A customer or supplier problem that needs fixing for good"
                 ]}
               ]
             }
           ]
         },
-        {"callout": "If Cora is not working when you need her, tell your Line Manager and carry on. Press Cora is not working on that screen, and your record will show it."}
+        {"callout": "Policies, SOPs and forms are not found through Cora. They are in the IMS folder on SharePoint: 01 The Kensite Way - Our IMS. You will learn your way round it in Section 4."}
       ],
       "notes": "New slide, added to the re-induction in December 2026. Wording taken from the Meet Cora slide in The Kensite Way."
     },

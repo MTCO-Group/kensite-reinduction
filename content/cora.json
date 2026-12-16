@@ -1,8 +1,9 @@
 {
- "title": "Working with Cora",
- "version": 1,
- "notice": "These are done live, in Teams, with Cora. They are not scored. What you type here prints on your re-induction record.",
+ "title": "Cora and the IMS",
+ "version": 2,
+ "notice": "These are done live. You log one real thing with Cora in Teams, and you find four real documents in the IMS folder on SharePoint. They are not scored. What you type here prints on your re-induction record.",
  "ifCoraIsDown": "If Cora is not working, press Cora is not working, tell your Line Manager and carry on. Your record will show it.",
+ "ifImsIsDown": "If you cannot open the IMS folder, press I cannot open the IMS folder, tell your Line Manager and carry on. Your record will show it.",
  "tasks": [
   {
    "id": "log",
@@ -30,61 +31,80 @@
    "id": "appraisal",
    "section": "3-appraised",
    "showAfter": "forms",
-   "type": "ask",
-   "heading": "Ask Cora",
-   "say": "How does my appraisal work, and which forms do I fill in?",
-   "then": "Open the document she points you to.",
+   "type": "find",
+   "heading": "Find it in the IMS",
+   "find": "Find the HR26 Appraisal Form, and the policy that explains how appraisals work.",
+   "record": "the HR26 Appraisal Form and the appraisal policy",
+   "where": [
+    "01 The Kensite Way - Our IMS > 03. IMS Forms and Templates > HR (Human Resources)",
+    "01 The Kensite Way - Our IMS > 05. Kensite Policies"
+   ],
+   "then": "Open both. Look at the green edge boxes on HR26: they are yours to fill in.",
    "answer": {
-    "label": "Which document did Cora point you to?",
+    "label": "Which policy explains appraisals? Give its reference and name.",
     "type": "text",
     "max": 200
    },
-   "confirm": "I asked Cora and opened the document."
+   "confirm": "I found both documents in the IMS folder and opened them."
   },
   {
    "id": "expenses",
    "section": "4-ims",
    "showAfter": "pol2",
-   "type": "ask",
-   "heading": "Ask Cora",
-   "say": "How do I submit expenses?",
-   "then": "Open the policy or form she points you to.",
+   "type": "find",
+   "heading": "Find it in the IMS",
+   "find": "Find the expenses policy, and the form you use to claim expenses.",
+   "record": "the expenses policy and the expenses form",
+   "where": [
+    "01 The Kensite Way - Our IMS > 05. Kensite Policies",
+    "01 The Kensite Way - Our IMS > 03. IMS Forms and Templates > FA (Finance)"
+   ],
+   "then": "Open both, and read what can be claimed.",
    "answer": {
-    "label": "What did Cora tell you to do? One line.",
+    "label": "Which policy and which form did you find? Give their references.",
     "type": "text",
     "max": 200
    },
-   "confirm": "I asked Cora and opened the document."
+   "confirm": "I found both documents in the IMS folder and opened them."
   },
   {
    "id": "nearmiss",
    "section": "5-safety",
    "showAfter": "report",
-   "type": "ask",
-   "heading": "Ask Cora",
-   "say": "How do I report a near miss?",
-   "then": "Open the document she points you to.",
+   "type": "find",
+   "heading": "Find it in the IMS",
+   "find": "Find the SOP that sets out how near misses are reported and investigated.",
+   "record": "the near miss SOP",
+   "where": [
+    "01 The Kensite Way - Our IMS > 02. IMS Processes"
+   ],
+   "then": "Open it and read how a near miss is reported.",
    "answer": {
-    "label": "What did Cora tell you to do? One line.",
+    "label": "Which SOP did you find? Give its reference and name.",
     "type": "text",
     "max": 200
    },
-   "confirm": "I asked Cora and opened the document."
+   "confirm": "I found the SOP in the IMS folder and opened it."
   },
   {
    "id": "absence",
    "section": "6-house-rules",
    "showAfter": "absence",
-   "type": "ask",
-   "heading": "Ask Cora",
-   "say": "I am going to be off sick tomorrow. What do I need to do?",
-   "then": "Open the policy she points you to.",
+   "type": "find",
+   "heading": "Find it in the IMS",
+   "find": "Find PO13, the Absence and Lateness Policy, and the form you fill in when you come back after being off sick.",
+   "record": "PO13 and the form for coming back after sickness",
+   "where": [
+    "01 The Kensite Way - Our IMS > 05. Kensite Policies",
+    "01 The Kensite Way - Our IMS > 03. IMS Forms and Templates > HR (Human Resources)"
+   ],
+   "then": "Open both, and read what you must do on the first day you are off.",
    "answer": {
-    "label": "What did Cora tell you to do? One line.",
+    "label": "Which form do you fill in when you come back? Give its reference and name.",
     "type": "text",
     "max": 200
    },
-   "confirm": "I asked Cora and opened the policy."
+   "confirm": "I found both documents in the IMS folder and opened them."
   }
  ]
 }
